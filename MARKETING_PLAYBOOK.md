@@ -15,7 +15,7 @@ A complete, step-by-step marketing playbook for launching and growing the Digita
 - [ ] Create a Linktree or similar link-in-bio page pointing to store
 
 ### Day 3–4: Listing Preparation
-- [ ] Upload all 13 template files to each platform
+- [ ] Upload all 14 template files to each platform
 - [ ] Create product images/mockups (use the provided product-mockup.jpg and bundle-showcase.jpg)
 - [ ] Write SEO-optimized titles and descriptions (copy from MARKETPLACE_LISTINGS.md)
 - [ ] Fill in all 15 tags on Etsy for each listing
@@ -141,8 +141,8 @@ A complete, step-by-step marketing playbook for launching and growing the Digita
 |-----|----------|---------|-----|
 | 1 | All | Launch announcement: "7 professional templates, instant download" | Link to store |
 | 2 | Instagram | Carousel: "5 templates every freelancer needs" | Save for later |
-| 3 | LinkedIn | Post: "I built 7 templates to solve my own freelance problems" | Comment your biggest template need |
-| 4 | Twitter/X | Thread: "How I organized my freelance business with these 7 templates" | Link in bio |
+| 3 | LinkedIn | Post: "I built 14 templates to solve my own freelance problems" | Comment your biggest template need |
+| 4 | Twitter/X | Thread: "How I organized my freelance business with these 14 templates" | Link in bio |
 | 5 | Pinterest | Pin: Invoice template mockup | Link to Etsy listing |
 | 6 | TikTok | Video: "POV: You just downloaded a professional invoice template" | Link in bio |
 | 7 | Instagram | Story: Behind-the-scenes of creating templates | Poll: which template should I make next? |

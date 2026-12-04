@@ -42,7 +42,7 @@ Transform rough drafts into professional, publication-ready documents.
 | Invoice template (branded) | Custom logo, colors, fields | 25–40 |
 | Budget tracker (custom categories) | Tailored to client's expense structure | 25–40 |
 | Content calendar (branded) | Client's platforms, cadence, branding | 25–40 |
-| Full template bundle (white-label) | All 7 templates rebranded for resale | 99–199 |
+| Full template bundle (white-label) | All 14 templates rebranded for resale | 99–199 |
 
 ## 5. Translation (where accurate delivery is possible)
 

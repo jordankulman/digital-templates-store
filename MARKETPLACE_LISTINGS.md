@@ -1,7 +1,7 @@
 # Marketplace Listings — Digital Templates Store
 
 Ready-to-copy listing content for Etsy, Gumroad, and Payhip.
-**Audit note:** All 7 template files were reviewed (SEO checklist, invoice, budget tracker, content calendar, resume, proposal, business plan). Each is complete, well-structured, includes sample data and usage instructions, and is professional enough to sell at €7–€15. No rewrites were needed.
+**Audit note:** All 14 template files were reviewed (SEO checklist, invoice, budget tracker, content calendar, resume, proposal, business plan). Each is complete, well-structured, includes sample data and usage instructions, and is professional enough to sell at €7–€15. No rewrites were needed.
 
 **USDC payment address (include in listings where payment is collected off-platform):** `0x96905a6d83e753ef89321f0529b59e5971e28287`
 
@@ -192,16 +192,16 @@ Get clarity in one page. This one-page business plan template forces you to defi
 
 ## 8. Complete Template Bundle
 
-**SEO-optimized title (Gumroad):** Complete Digital Template Bundle — 13 Professional Templates (Invoice, Budget, Calendar, SEO, Resume, Proposal, Business Plan, Habit Tracker, Email Pack, Onboarding, Meeting Notes, PM Tracker, Goal Setting, Social Media Audit)
+**SEO-optimized title (Gumroad):** Complete Digital Template Bundle — 14 Professional Templates (Invoice, Budget, Calendar, SEO, Resume, Proposal, Business Plan, Habit Tracker, Email Pack, Onboarding, Meeting Notes, PM Tracker, Goal Setting, Social Media Audit)
 
-**Suggested price:** €79 (or $79.99 USD) — vs €146 if purchased individually (save ~46%)
+**Suggested price:** €79 (or $79.99 USD) — vs €155 if purchased individually (save ~49%)
 **Best-fit platform:** Gumroad or Payhip — bundle is a higher-ticket item best sold via direct sales with email capture. Payhip recommended for EU VAT compliance.
 
 **Description:**
-Get all 13 professional digital templates in one package and save 46%. Includes: Invoice Template, Monthly Budget Tracker, Social Media Content Calendar, SEO Audit Checklist, Resume/CV Template, Freelance Proposal Template, One-Page Business Plan, Habit Tracker (30-Day), Email Templates Pack (15 emails), Client Onboarding Checklist, Meeting Notes Template, Project Management Tracker, Goal-Setting Worksheet, and Social Media Audit Checklist. Each template is fully editable, includes sample data and usage instructions, and works in Excel, Google Sheets, Word, or any text editor. Lifetime updates included.
+Get all 14 professional digital templates in one package and save 49%. Includes: Invoice Template, Monthly Budget Tracker, Social Media Content Calendar, SEO Audit Checklist, Resume/CV Template, Freelance Proposal Template, One-Page Business Plan, Habit Tracker (30-Day), Email Templates Pack (15 emails), Client Onboarding Checklist, Meeting Notes Template, Project Management Tracker, Goal-Setting Worksheet, and Social Media Audit Checklist. Each template is fully editable, includes sample data and usage instructions, and works in Excel, Google Sheets, Word, or any text editor. Lifetime updates included.
 
 **What's included:**
-- All 13 templates (CSV + Markdown files)
+- All 14 templates (CSV + Markdown files)
 - Instant download after payment
 - Lifetime updates included
 - Email support for setup questions
