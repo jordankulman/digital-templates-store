@@ -1,0 +1,110 @@
+# Project Management Tracker — CSV Template
+
+A ready-to-use project tracker for managing tasks, milestones, owners, deadlines, and status across any project. Open in Excel, Google Sheets, or import into Notion/Airtable. Includes sample data for a website redesign project.
+
+---
+
+## How to Use
+
+1. **One row per task.** Keep tasks small (1–3 days of work each).
+2. **Status workflow:** Not Started → In Progress → Review → Done (or Blocked).
+3. **Priority:** P1 (urgent/critical), P2 (important), P3 (nice-to-have).
+4. **Dependencies:** Reference task IDs that must finish before this one starts.
+5. **Update daily** during standups. Review weekly in team meetings.
+
+---
+
+## Template (CSV-ready — copy into spreadsheet)
+
+### Sheet 1: Task Tracker
+
+| Task ID | Task Name | Phase | Owner | Priority | Status | Start Date | Due Date | Completed Date | Est. Hours | Actual Hours | % Complete | Dependencies | Notes |
+|---------|-----------|-------|-------|----------|--------|------------|----------|----------------|------------|--------------|------------|--------------|-------|
+| T-001 | Define project scope & goals | Planning | Jordan | P1 | Done | 2026-01-05 | 2026-01-07 | 2026-01-07 | 4 | 3.5 | 100% | — | Approved by client |
+| T-002 | Create project timeline | Planning | Jordan | P1 | Done | 2026-01-07 | 2026-01-08 | 2026-01-08 | 2 | 2 | 100% | T-001 | Shared with client |
+| T-003 | Gather brand assets | Planning | Client | P2 | Done | 2026-01-08 | 2026-01-10 | 2026-01-09 | 1 | 1 | 100% | — | Logo, colors, fonts received |
+| T-004 | Wireframe homepage | Design | Alex | P1 | Done | 2026-01-12 | 2026-01-16 | 2026-01-15 | 8 | 9 | 100% | T-001, T-003 | 2 rounds of revisions |
+| T-005 | Wireframe inner pages | Design | Alex | P2 | Done | 2026-01-16 | 2026-01-20 | 2026-01-19 | 6 | 5.5 | 100% | T-004 | 3 pages: About, Services, Contact |
+| T-006 | Design mockups (desktop) | Design | Alex | P1 | In Progress | 2026-01-21 | 2026-01-28 | | 12 | 7 | 60% | T-004, T-005 | Figma file in progress |
+| T-007 | Design mockups (mobile) | Design | Alex | P2 | Not Started | 2026-01-28 | 2026-02-02 | | 8 | 0 | 0% | T-006 | Responsive breakpoints |
+| T-008 | Client review: design | Review | Client | P1 | Not Started | 2026-02-03 | 2026-02-05 | | 2 | 0 | 0% | T-006, T-007 | Presentation call |
+| T-009 | Set up dev environment | Development | Sam | P1 | Not Started | 2026-02-06 | 2026-02-07 | | 3 | 0 | 0% | T-008 | Repo, hosting, CI/CD |
+| T-010 | Build homepage | Development | Sam | P1 | Not Started | 2026-02-09 | 2026-02-13 | | 10 | 0 | 0% | T-009 | HTML/CSS/JS |
+| T-011 | Build inner pages | Development | Sam | P2 | Not Started | 2026-02-13 | 2026-02-18 | | 8 | 0 | 0% | T-010 | About, Services, Contact |
+| T-012 | Implement CMS | Development | Sam | P2 | Not Started | 2026-02-18 | 2026-02-20 | | 6 | 0 | 0% | T-011 | Headless CMS setup |
+| T-013 | QA & cross-browser testing | QA | Jordan | P1 | Not Started | 2026-02-23 | 2026-02-25 | | 6 | 0 | 0% | T-010, T-011, T-012 | Chrome, Safari, Firefox, mobile |
+| T-014 | Performance optimization | QA | Sam | P2 | Not Started | 2026-02-25 | 2026-02-26 | | 4 | 0 | 0% | T-013 | Lighthouse score ≥ 90 |
+| T-015 | Client review: staging | Review | Client | P1 | Not Started | 2026-02-27 | 2026-03-02 | | 2 | 0 | 0% | T-013, T-014 | Staging URL review |
+| T-016 | Revisions round 1 | Development | Sam | P1 | Not Started | 2026-03-03 | 2026-03-05 | | 6 | 0 | 0% | T-015 | Client feedback |
+| T-017 | Revisions round 2 | Development | P2 | Not Started | 2026-03-06 | 2026-03-09 | | 4 | 0 | 0% | T-016 | Polish & edge cases |
+| T-018 | Final QA | QA | Jordan | P1 | Not Started | 2026-03-10 | 2026-03-11 | | 4 | 0 | 0% | T-016, T-017 | Pre-launch checklist |
+| T-019 | Deploy to production | Launch | Sam | P1 | Not Started | 2026-03-12 | 2026-03-12 | | 2 | 0 | 0% | T-018 | DNS, SSL, go-live |
+| T-020 | Post-launch monitoring (7 days) | Launch | Jordan | P2 | Not Started | 2026-03-13 | 2026-03-20 | | 4 | 0 | 0% | T-019 | Bug fixes, analytics check |
+| T-021 | Project retrospective | Closing | Jordan | P3 | Not Started | 2026-03-20 | 2026-03-20 | | 1 | 0 | 0% | T-020 | Lessons learned doc |
+
+---
+
+### Sheet 2: Milestones
+
+| Milestone | Target Date | Status | Owner | Notes |
+|-----------|-------------|--------|-------|-------|
+| Project kickoff | 2026-01-08 | ✅ Complete | Jordan | |
+| Design approved | 2026-02-05 | ⏳ Pending | Alex | Waiting on client review |
+| Development complete | 2026-02-20 | ⏳ Pending | Sam | |
+| Staging review | 2026-03-02 | ⏳ Pending | Client | |
+| Production launch | 2026-03-12 | ⏳ Pending | Sam | |
+| Post-launch review | 2026-03-20 | ⏳ Pending | Jordan | |
+
+---
+
+### Sheet 3: Dashboard (auto-calculated)
+
+| Metric | Formula | Example |
+|--------|---------|---------|
+| Total tasks | =COUNTA(A2:A100) | 21 |
+| Tasks done | =COUNTIF(F2:F100,"Done") | 3 |
+| Tasks in progress | =COUNTIF(F2:F100,"In Progress") | 1 |
+| Tasks not started | =COUNTIF(F2:F100,"Not Started") | 17 |
+| Tasks blocked | =COUNTIF(F2:F100,"Blocked") | 0 |
+| Overall % complete | =AVERAGE(L2:L100) | 12% |
+| Total estimated hours | =SUM(J2:J100) | 101 |
+| Total actual hours | =SUM(K2:K100) | 28 |
+| Variance (est vs actual) | =SUM(K2:K100)-SUM(J2:J100) | -73 |
+| Overdue tasks | =COUNTIFS(G2:G100,"<"&TODAY(),F2:F100,"<>Done") | 0 |
+| P1 tasks remaining | =COUNTIFS(E2:E100,"P1",F2:F100,"<>Done") | 14 |
+
+---
+
+### Sheet 4: Team Roster
+
+| Name | Role | Email | Hourly Rate | Availability (hrs/week) | Assigned Tasks |
+|------|------|-------|-------------|------------------------|----------------|
+| Jordan | Project Manager | jordan@example.com | €45 | 20 | T-001, T-002, T-013, T-018, T-020, T-021 |
+| Alex | Designer | alex@example.com | €40 | 25 | T-004, T-005, T-006, T-007 |
+| Sam | Developer | sam@example.com | €50 | 30 | T-009, T-010, T-011, T-012, T-014, T-016, T-017, T-019 |
+| Client | Stakeholder | client@example.com | — | 5 | T-003, T-008, T-015 |
+
+---
+
+## Formulas Reference (Google Sheets / Excel)
+
+- **% Complete:** `=IF(F2="Done",1,IF(F2="In Progress",0.5,0))` (manual) or use actual/estimated
+- **Overdue:** `=IF(AND(G2<TODAY(),F2<>"Done"),"OVERDUE","")`
+- **Days remaining:** `=G2-TODAY()`
+- **Status color coding:** Conditional formatting — Green=Done, Blue=In Progress, Yellow=Not Started, Red=Blocked/Overdue
+
+---
+
+## Tips for Effective Project Management
+
+1. **Break tasks into 1–3 day chunks.** If a task takes longer, split it.
+2. **Update status daily.** Stale data = bad decisions.
+3. **Review dependencies before starting.** Don't begin T-007 until T-006 is done.
+4. **Track actual vs estimated hours.** This improves future estimates.
+5. **Flag blockers immediately.** Don't wait for the weekly meeting.
+6. **Limit WIP (work in progress).** Focus on finishing, not starting.
+7. **Celebrate milestones.** Acknowledge completed phases with the team.
+
+---
+
+*Template v1.0 — 2026. Works in Excel, Google Sheets, LibreOffice, Numbers, Notion, Airtable.*
