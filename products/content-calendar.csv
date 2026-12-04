@@ -1,0 +1,34 @@
+Date,Day,Platform,Content Type,Topic / Title,Caption / Copy,Hashtags,Visual Asset,Status,Due Date,Notes
+2026-12-07,Monday,Instagram,Carousel,"5 tips for better sleep","Struggling to fall asleep? Swipe for 5 science-backed tips that actually work.",#sleep #wellness #healthtips #selfcare,"carousel-sleep.png",Draft,2026-12-05,"Post at 7pm"
+2026-12-07,Monday,LinkedIn,Text post,"Weekly industry insight","This week in [industry]: 3 trends worth watching.",#industry #trends #business,"none",Scheduled,2026-12-06,"Engage in comments for 30 min after posting"
+2026-12-08,Tuesday,Instagram,Reel,"Behind the scenes","A day in the life at [brand].",#bts #team #companyculture,"reel-bts.mp4",Draft,2026-12-06,
+2026-12-09,Wednesday,Twitter/X,Thread,"How to [achieve X]","Thread: 7 steps to [outcome]. 🧵",#howto #productivity #tips,"thread-graphics.png",Idea,2026-12-07,
+2026-12-10,Thursday,Instagram,Story,"Q&A","Ask me anything about [topic].",#ama #community,"story-template.png",Idea,2026-12-08,
+2026-12-10,Thursday,Facebook,Link post,"New blog post","We just published: [title]. Read it here →",#blog #reading,"blog-cover.png",Idea,2026-12-08,
+2026-12-11,Friday,Instagram,Single image,"Quote graphic","\"[inspirational quote]\" - [author]",#quotes #motivation,"quote-template.png",Idea,2026-12-09,
+2026-12-12,Saturday,Instagram,Carousel,"Product feature spotlight","Meet [product]: here's what makes it different.",#product #launch #new,"product-spotlight.png",Idea,2026-12-10,
+2026-12-13,Sunday,LinkedIn,Article,"Long-form thought leadership","[Title of article]",#leadership #insights,"article-cover.png",Idea,2026-12-11,
+2026-12-14,Monday,Instagram,Reel,"Tutorial","How to [do thing] in 60 seconds.",#tutorial #howto #reels,"tutorial.mp4",Idea,2026-12-12,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+
+# INSTRUCTIONS:
+# - Status values: Idea / Draft / Scheduled / Posted / Archived
+# - Content Types: Carousel / Reel / Single image / Story / Text post / Thread / Article / Video / Link post
+# - Platforms: Instagram / Facebook / LinkedIn / Twitter/X / TikTok / YouTube / Pinterest / Email
+# - Fill 'Due Date' = when the asset must be ready; 'Date' = publish date.
+# - Recommended: color-code by Status; add a separate 'Analytics' tab to track reach/engagement per post.
+# - Tip: batch-create 2 weeks of content in one session, then schedule.
