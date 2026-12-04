@@ -192,16 +192,16 @@ Get clarity in one page. This one-page business plan template forces you to defi
 
 ## 8. Complete Template Bundle
 
-**SEO-optimized title (Gumroad):** Complete Digital Template Bundle — 7 Professional Templates (Invoice, Budget, Calendar, SEO, Resume, Proposal, Business Plan)
+**SEO-optimized title (Gumroad):** Complete Digital Template Bundle — 13 Professional Templates (Invoice, Budget, Calendar, SEO, Resume, Proposal, Business Plan, Habit Tracker, Email Pack, Onboarding, Meeting Notes, PM Tracker, Goal Setting, Social Media Audit)
 
-**Suggested price:** €49 (or $49.99 USD) — vs €79 if purchased individually (save ~38%)
+**Suggested price:** €79 (or $79.99 USD) — vs €146 if purchased individually (save ~46%)
 **Best-fit platform:** Gumroad or Payhip — bundle is a higher-ticket item best sold via direct sales with email capture. Payhip recommended for EU VAT compliance.
 
 **Description:**
-Get all 7 professional digital templates in one package and save. Includes: Invoice Template, Monthly Budget Tracker, Social Media Content Calendar, SEO Audit Checklist, Resume/CV Template, Freelance Proposal Template, and One-Page Business Plan. Each template is fully editable, includes sample data and usage instructions, and works in Excel, Google Sheets, Word, or any text editor. Lifetime updates included.
+Get all 13 professional digital templates in one package and save 46%. Includes: Invoice Template, Monthly Budget Tracker, Social Media Content Calendar, SEO Audit Checklist, Resume/CV Template, Freelance Proposal Template, One-Page Business Plan, Habit Tracker (30-Day), Email Templates Pack (15 emails), Client Onboarding Checklist, Meeting Notes Template, Project Management Tracker, Goal-Setting Worksheet, and Social Media Audit Checklist. Each template is fully editable, includes sample data and usage instructions, and works in Excel, Google Sheets, Word, or any text editor. Lifetime updates included.
 
 **What's included:**
-- All 7 templates (CSV + Markdown files)
+- All 13 templates (CSV + Markdown files)
 - Instant download after payment
 - Lifetime updates included
 - Email support for setup questions
@@ -214,15 +214,213 @@ Get all 7 professional digital templates in one package and save. Includes: Invo
 
 ---
 
-## Platform comparison (quick reference)
+## 9. Habit Tracker (30-Day Challenge)
 
-| Platform | Best for | Fees | EU VAT | Built-in traffic |
-|----------|----------|------|--------|------------------|
-| Etsy | High-search, impulse-buy templates (invoice, budget, calendar, resume, SEO) | Listing + transaction fees | Handled | Yes (largest) |
-| Gumroad | B2B / higher-ticket items (proposal, business plan, bundle) | Transaction fee only | Seller handles | No (you drive traffic) |
-| Payhip | EU sellers wanting automatic VAT handling; bundles | Transaction fee only | Automatic | No (you drive traffic) |
+**SEO-optimized title (Etsy):** 30-Day Habit Tracker Template — Excel & Google Sheets Daily Habit Tracker with Weekly Summaries
 
-**Recommendation:** List the 5 impulse-buy templates on Etsy (for search traffic), list the proposal, business plan, and bundle on Gumroad + Payhip (for direct sales and EU VAT compliance). Cross-link between platforms.
+**Suggested price:** €9 (or $9.99 USD)
+**Best-fit platform:** Etsy — "habit tracker" gets ~18,100 searches/month; strong impulse-buy in productivity niche.
+
+**Description:**
+Build (or break) habits with a clean, ready-to-use 30-day tracker. Track up to 10 habits daily with simple checkmarks, weekly completion rates, and a monthly score. Includes 30+ habit ideas by category (health, productivity, mindset, finance) and tips for success. Works in Excel, Google Sheets, or any spreadsheet app.
+
+**What's included:**
+- CSV file (Excel / Google Sheets / LibreOffice)
+- Daily tracker (10 habits × 30 days with weekly % columns)
+- Weekly summary sheet (4 weeks with completion ratios)
+- Monthly dashboard (total completions, completion rate, best/worst habit, longest streak)
+- Formulas for weekly %, month %, daily totals, and status color coding
+- 30+ habit ideas by category
+- Success tips (start small, habit stacking, don't break the chain)
+
+**Who it's for:** Anyone building new habits, breaking bad ones, or running a 30-day challenge.
+
+**Format:** CSV. Instant download.
+
+**Tags/keywords:** habit tracker, 30 day challenge, habit tracker template, daily habit tracker, habit tracker spreadsheet, google sheets habit tracker, excel habit tracker, productivity tracker, habit building, routine tracker, habit log, monthly habit tracker, challenge tracker, self improvement template, habit streak tracker
+
+---
+
+## 10. Email Templates Pack
+
+**SEO-optimized title (Gumroad):** Professional Email Templates Pack — 15 Ready-to-Use Emails for Freelancers & Small Business
+
+**Suggested price:** €15 (or $14.99 USD)
+**Best-fit platform:** Gumroad — B2B audience (freelancers, consultants, agencies); direct sales with email capture. Also suitable for Payhip.
+
+**Description:**
+Stop staring at a blank screen. This pack includes 15 professional email templates covering the full client lifecycle: cold outreach, proposal follow-ups, onboarding, weekly status updates, deliverable reviews, invoicing, payment reminders, project completion, testimonial requests, referral requests, and more. Each template has bracketed placeholders — just fill in the blanks and send.
+
+**What's included:**
+- Markdown file (copy into Gmail, Outlook, or any email client)
+- 15 complete email templates with subject lines
+- Cold outreach (2 versions: direct + value-first)
+- Proposal follow-up (no response)
+- Kickoff / welcome email
+- Weekly status update
+- Deliverable ready for review
+- Invoice sent
+- Payment reminder (friendly + firm)
+- Project completion / handoff
+- Testimonial request
+- Referral request
+- Out of office auto-reply
+- Declining a project politely
+- Upsell / additional services offer
+- Usage notes: personalization tips, timing, legal compliance
+
+**Who it's for:** Freelancers, consultants, agencies, and small business owners who communicate with clients via email.
+
+**Format:** Markdown (.md). Instant download.
+
+**Tags/keywords:** email templates, freelance email templates, client email templates, business email templates, proposal follow up email, invoice email template, cold outreach template, professional email, email swipe file, client communication, freelancer tools, email scripts, business correspondence, outreach templates, client management
+
+---
+
+## 11. Client Onboarding Checklist
+
+**SEO-optimized title (Etsy):** Client Onboarding Checklist Template — Freelancer & Agency Onboarding Process (Complete Workflow)
+
+**Suggested price:** €12 (or $12.99 USD)
+**Best-fit platform:** Etsy — "client onboarding" gets ~1,900 searches/month; low competition in this niche.
+
+**Description:**
+Never miss a step when onboarding a new client. This comprehensive checklist covers pre-kickoff (admin, legal, info gathering, scheduling), a 60-minute kickoff meeting agenda, first week checklist, first month checklist, a client intake questionnaire (14 questions), a mid-project check-in survey, red flags to watch for, and a completion sign-off sheet.
+
+**What's included:**
+- Markdown file (print or use digitally)
+- Pre-kickoff checklist (admin, legal, info gathering, scheduling)
+- Client intake questionnaire (14 questions)
+- 60-minute kickoff meeting agenda (3 parts)
+- First week checklist (7 items)
+- First month checklist (8 items)
+- Mid-project check-in survey (3 questions)
+- Red flags table (5 warning signs + actions)
+- Onboarding completion sign-off sheet
+
+**Who it's for:** Freelancers, consultants, agencies, and service providers who work with clients.
+
+**Format:** Markdown (.md). Instant download.
+
+**Tags/keywords:** client onboarding checklist, onboarding template, freelancer onboarding, client management, onboarding process, client intake form, kickoff meeting template, agency onboarding, client onboarding process, new client checklist, service provider template, client experience, onboarding workflow, client welcome, project kickoff
+
+---
+
+## 12. Meeting Notes Template
+
+**SEO-optimized title (Etsy):** Meeting Notes Template — Professional Meeting Minutes with Action Items & Decisions (Notion/Docs)
+
+**Suggested price:** €7 (or $7.99 USD)
+**Best-fit platform:** Etsy — "meeting notes template" gets ~3,600 searches/month; low price = impulse buy.
+
+**Description:**
+Capture every meeting's decisions, action items, and follow-ups with this clean, reusable template. Works for team meetings, 1:1s, client reviews, sprint planning, and standups. Includes 6 meeting type variations, a decisions log, parking lot, and tips for effective note-taking.
+
+**What's included:**
+- Markdown file (Notion, Google Docs, Word, Obsidian)
+- Meeting details header (title, date, time, attendees, facilitator)
+- Agenda section
+- Discussion notes (summary, key points, decisions, open questions per topic)
+- Action items table (action, owner, due date, status)
+- Decisions log (decision, made by, date, rationale)
+- Parking lot (ideas to revisit)
+- Next meeting preview
+- 4 meeting type variations (1:1, client review, sprint planning, standup)
+- 7 tips for effective meeting notes
+
+**Who it's for:** Professionals, team leads, project managers, and anyone who runs or attends meetings.
+
+**Format:** Markdown (.md). Instant download.
+
+**Tags/keywords:** meeting notes template, meeting minutes template, action items template, meeting agenda, meeting notes, professional meeting template, team meeting notes, 1 on 1 template, sprint planning template, standup template, meeting tracker, decision log, meeting minutes, note taking template, meeting summary
+
+---
+
+## 13. Project Management Tracker
+
+**SEO-optimized title (Etsy):** Project Management Tracker Spreadsheet — Task Tracker with Milestones, Dashboard & Team Roster (Excel/Sheets)
+
+**Suggested price:** €12 (or $12.99 USD)
+**Best-fit platform:** Etsy — "project management template" gets ~6,600 searches/month; spreadsheet category sells well.
+
+**Description:**
+Manage any project from kickoff to launch with this 4-sheet tracker. Includes a 21-task template (with sample data for a website redesign), milestone tracker, auto-calculated dashboard (tasks done, % complete, hours variance, overdue count), and team roster. All formulas included — just add your tasks.
+
+**What's included:**
+- CSV file (Excel / Google Sheets / LibreOffice)
+- Sheet 1: Task Tracker (21 sample tasks with IDs, phases, owners, priorities, status, dates, hours, dependencies)
+- Sheet 2: Milestones (6 milestones with target dates and status)
+- Sheet 3: Dashboard (11 auto-calculated metrics with formulas)
+- Sheet 4: Team Roster (name, role, email, rate, availability, assigned tasks)
+- Formulas reference (overdue, days remaining, status color coding)
+- 7 tips for effective project management
+
+**Who it's for:** Project managers, freelancers, agencies, and teams managing any type of project.
+
+**Format:** CSV. Instant download.
+
+**Tags/keywords:** project management template, project tracker spreadsheet, task tracker, project management excel, google sheets project tracker, project plan template, milestone tracker, project dashboard, team task tracker, project management tool, gantt chart alternative, project organizer, project tracking spreadsheet, task management template, project planning
+
+---
+
+## 14. Goal-Setting Worksheet
+
+**SEO-optimized title (Etsy):** Goal Setting Worksheet Template — SMART Goals, 90-Day Action Plan & Weekly Check-Ins
+
+**Suggested price:** €9 (or $9.99 USD)
+**Best-fit platform:** Etsy — "goal setting template" gets ~2,400 searches/month; strong in productivity/planning niche.
+
+**Description:**
+Turn vague wishes into achieved goals. This worksheet uses the SMART framework (Specific, Measurable, Achievable, Relevant, Time-bound) to define up to 3 goals, then builds a 90-day action plan with weekly milestones, obstacle planning (pre-mortem), accountability tracking, and a 90-day review. Includes weekly check-in templates.
+
+**What's included:**
+- Markdown file (print or use digitally)
+- Part 1: Vision & values (1-year vision, top 3 values, sacrifices)
+- Part 2: SMART goal definition (3 goals with all 5 elements + goal statement)
+- Part 3: 90-day action plan (weekly milestones with hours and status)
+- Part 4: Obstacle planning (pre-mortem: 3 likely failure reasons + prevention)
+- Part 5: Accountability & tracking (partner, method, reward, consequence)
+- Part 6: Weekly check-in template (progress, wins, challenges, adjustments)
+- Part 7: 90-day review (target vs actual, lessons learned, next cycle planning)
+- 7 goal-setting tips
+
+**Who it's for:** Individuals, entrepreneurs, coaches, and teams setting personal or professional goals.
+
+**Format:** Markdown (.md). Instant download.
+
+**Tags/keywords:** goal setting template, smart goals template, goal setting worksheet, 90 day plan, goal tracker, personal development template, goal planning, action plan template, goal setting worksheet printable, smart goals worksheet, productivity template, goal achievement, quarterly planning, goal setting pdf, new year goals template
+
+---
+
+## 15. Social Media Audit Checklist
+
+**SEO-optimized title (Etsy):** Social Media Audit Checklist — 40-Point Review for Instagram, LinkedIn, TikTok & More
+
+**Suggested price:** €12 (or $12.99 USD)
+**Best-fit platform:** Etsy — "social media audit" gets ~1,300 searches/month; very low competition, high value.
+
+**Description:**
+Audit your entire social media presence in 1–2 hours with this 40-point checklist. Covers profile optimization (all platforms + platform-specific), content quality and performance, engagement and community management, competitor analysis, analytics tracking, and tools/workflow. Includes a scoring system and 30-day improvement plan.
+
+**What's included:**
+- Markdown file (print or use digitally)
+- Part 1: Profile optimization (10 universal + 7 platform-specific checks)
+- Part 2: Content audit (quality, performance, gaps — 12 checks)
+- Part 3: Engagement & community (8 checks)
+- Part 4: Competitor analysis (table template for 3 competitors)
+- Part 5: Analytics & tracking (6 checks)
+- Part 6: Tools & workflow (6 checks)
+- Scoring system (5 tiers: Excellent to Critical)
+- 30-day improvement plan (4 weeks, daily tasks)
+- Platform-specific best practices table (7 platforms)
+
+**Who it's for:** Social media managers, business owners, creators, and agencies auditing social presence.
+
+**Format:** Markdown (.md). Instant download.
+
+**Tags/keywords:** social media audit checklist, social media audit template, social media review, social media strategy, instagram audit, linkedin audit, social media assessment, social media evaluation, social media checklist, social media management, social media optimization, social media audit tool, social media report, content audit, social media analysis
+
+---
 
 ## Listing checklist (before publishing)
 
