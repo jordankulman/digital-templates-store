@@ -1,0 +1,85 @@
+# Habit Tracker Template — 30-Day Challenge
+
+A clean, ready-to-use habit tracker for building (or breaking) habits over 30 days. Track up to 10 habits daily with simple checkmarks, weekly summaries, and a monthly completion score. Works in Excel, Google Sheets, or any spreadsheet app.
+
+---
+
+## How to Use
+
+1. **Define your habits** in the "Habits" column (max 10 recommended).
+2. **Check off daily** — type `x` or `1` in the day cell when you complete a habit.
+3. **Weekly summary** auto-calculates completion rate per habit per week.
+4. **Monthly score** shows overall consistency (target: 80%+).
+
+---
+
+## Template Structure (CSV-ready)
+
+### Sheet 1: Daily Tracker
+
+| Habit | Day 1 | Day 2 | Day 3 | Day 4 | Day 5 | Day 6 | Day 7 | Week 1 % | Day 8 | ... | Day 30 | Month % |
+|-------|-------|-------|-------|-------|-------|-------|-------|----------|-------|-----|--------|---------|
+| Drink 8 glasses water | x | x | | x | x | x | x | 86% | | | | |
+| 30 min exercise | x | | x | x | | x | x | 71% | | | | |
+| Read 20 pages | x | x | x | x | x | | x | 86% | | | | |
+| Sleep before 11pm | | x | x | x | x | x | x | 86% | | | | |
+| No social media after 9pm | x | x | x | | x | x | x | 86% | | | | |
+| Journal 5 min | x | x | x | x | x | x | x | 100% | | | | |
+| **Daily Total** | 6 | 6 | 5 | 5 | 5 | 5 | 6 | | | | | |
+| **Daily %** | 100% | 100% | 83% | 83% | 83% | 83% | 100% | | | | | |
+
+### Sheet 2: Weekly Summary
+
+| Habit | Week 1 | Week 2 | Week 3 | Week 4 | Total | Best Week |
+|-------|--------|--------|--------|--------|-------|-----------|
+| Drink 8 glasses water | 6/7 | | | | | |
+| 30 min exercise | 5/7 | | | | | |
+| Read 20 pages | 6/7 | | | | | |
+| Sleep before 11pm | 6/7 | | | | | |
+| No social media after 9pm | 6/7 | | | | | |
+| Journal 5 min | 7/7 | | | | | |
+| **Weekly Total** | 36/42 | | | | | |
+
+### Sheet 3: Monthly Dashboard
+
+| Metric | Value |
+|--------|-------|
+| Total habit completions | (sum of all x's) |
+| Total possible completions | habits × 30 |
+| Monthly completion rate | completions / possible |
+| Best habit (highest %) | |
+| Worst habit (lowest %) | |
+| Best day of week | |
+| Longest streak | |
+
+---
+
+## Formulas (Google Sheets / Excel)
+
+- **Weekly %:** `=COUNTIF(B2:H2,"x")/7` (adjust range per week)
+- **Month %:** `=COUNTIF(B2:AE2,"x")/30`
+- **Daily Total:** `=COUNTIF(B2:B8,"x")`
+- **Status color coding:** Conditional formatting — green ≥ 80%, yellow 50–79%, red < 50%
+
+---
+
+## Tips for Success
+
+1. **Start small:** 3–5 habits max for your first 30 days.
+2. **Stack habits:** Attach new habits to existing routines (e.g., "read after morning coffee").
+3. **Don't break the chain:** Visual streaks are motivating — aim for unbroken rows.
+4. **Review weekly:** Every Sunday, review Week % and adjust habits that are too hard.
+5. **Reward yourself:** Set a reward for hitting 80%+ monthly completion.
+
+---
+
+## Habit Ideas (by category)
+
+**Health:** Drink 8 glasses water, 30 min exercise, Sleep 7+ hours, Eat 5 servings fruit/veg, No alcohol, Stretch 10 min
+**Productivity:** Read 20 pages, Journal 5 min, Plan tomorrow tonight, No phone first hour, Inbox zero, Deep work 2 hrs
+**Mindset:** Meditate 10 min, Gratitude list 3 items, No complaining, Learn one new thing, Call a friend/family
+**Finance:** Track expenses, No impulse buys, Save €10/day, Review budget weekly
+
+---
+
+*Template v1.0 — 2026. Print the tracker or use digitally. Works in Excel, Google Sheets, LibreOffice, Numbers.*
