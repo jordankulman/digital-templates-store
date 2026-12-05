@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Invoice Calculator — Digital Templates Store</title>
+<meta name="description" content="Free invoice calculator. Calculate invoice totals, tax, and discounts instantly. No signup required.">
+<style>
+  :root { --bg:#0f172a; --card:#1e293b; --accent:#38bdf8; --text:#e2e8f0; --muted:#94a3b8; --border:#334155; --green:#22c55e; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; padding:24px; }
+  .container { max-width:800px; margin:0 auto; }
+  h1 { font-size:2rem; margin-bottom:8px; }
+  h1 span { color:var(--accent); }
+  .subtitle { color:var(--muted); margin-bottom:32px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:24px; margin-bottom:20px; }
+  .card h2 { font-size:1.3rem; margin-bottom:16px; color:var(--accent); }
+  .form-group { margin-bottom:16px; }
+  .form-group label { display:block; margin-bottom:6px; color:var(--muted); font-size:0.9rem; }
+  .form-group input, .form-group select { width:100%; padding:10px 12px; border-radius:8px; border:1px solid var(--border); background:var(--bg); color:var(--text); font-size:1rem; }
+  .form-group input:focus, .form-group select:focus { outline:none; border-color:var(--accent); }
+  .row { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  .btn { padding:12px 24px; background:var(--accent); color:#0f172a; font-weight:600; border:none; border-radius:8px; cursor:pointer; font-size:1rem; width:100%; }
+  .btn:hover { opacity:0.9; }
+  .btn-green { background:var(--green); }
+  table { width:100%; border-collapse:collapse; margin-top:16px; }
+  th, td { padding:10px 12px; text-align:left; border-bottom:1px solid var(--border); }
+  th { color:var(--muted); font-size:0.85rem; text-transform:uppercase; }
+  td { font-size:0.95rem; }
+  .total-row { font-weight:700; color:var(--accent); font-size:1.1rem; }
+  .result-box { background:var(--bg); border:1px solid var(--border); border-radius:8px; padding:20px; margin-top:20px; }
+  .result-box .line { display:flex; justify-content:space-between; padding:6px 0; }
+  .result-box .line.total { font-weight:700; color:var(--accent); border-top:1px solid var(--border); padding-top:12px; margin-top:8px; }
+  .email-capture { background:linear-gradient(135deg,#1e293b,#0f172a); border:2px solid var(--green); border-radius:12px; padding:24px; margin-top:32px; text-align:center; }
+  .email-capture h2 { color:var(--green); margin-bottom:8px; }
+  .email-capture input { padding:10px 12px; border-radius:8px; border:1px solid var(--border); background:var(--bg); color:var(--text); width:100%; max-width:300px; margin:8px; }
+  .email-capture button { padding:10px 20px; background:var(--green); color:#0f172a; font-weight:600; border:none; border-radius:8px; cursor:pointer; }
+  .footer { text-align:center; color:var(--muted); font-size:0.85rem; margin-top:40px; padding-top:20px; border-top:1px solid var(--border); }
+  .footer a { color:var(--accent); text-decoration:none; }
+  @media(max-width:600px){ .row { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>Free <span>Invoice Calculator</span></h1>
+  <p class="subtitle">Calculate invoice totals, tax, and discounts instantly. No signup required.</p>
+
+  <div class="card">
+    <h2>Invoice Details</h2>
+    <div class="row">
+      <div class="form-group">
+        <label for="client">Client Name</label>
+        <input type="text" id="client" placeholder="Acme Corp">
+      </div>
+      <div class="form-group">
+        <label for="invoiceNum">Invoice Number</label>
+        <input type="text" id="invoiceNum" placeholder="INV-2026-001">
+      </div>
+    </div>
+    <div class="row">
+      <div class="form-group">
+        <label for="issueDate">Issue Date</label>
+        <input type="date" id="issueDate">
+      </div>
+      <div class="form-group">
+        <label for="dueDate">Due Date</label>
+        <input type="date" id="dueDate">
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Line Items</h2>
+    <table id="itemsTable">
+      <thead>
+        <tr>
+          <th>Description</th>
+          <th>Qty</th>
+          <th>Unit Price</th>
+          <th>Total</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody id="itemsBody">
+        <tr>
+          <td><input type="text" placeholder="Service description" style="width:100%;padding:8px;border-radius:6px;border:1px solid var(--border);background:var(--bg);color:var(--text);"></td>
+          <td><input type="number" value="1" min="1" style="width:60px;padding:8px;border-radius:6px;border:1px solid var(--border);background:var(--bg);color:var(--text);"></td>
+          <td><input type="number" value="0" min="0" step="0.01" style="width:90px;padding:8px;border-radius:6px;border:1px solid var(--border);background:var(--bg);color:var(--text);"></td>
+          <td class="item-total">€0.00</td>
+          <td><button onclick="removeRow(this)" style="background:none;border:none;color:#ef4444;cursor:pointer;font-size:1.2rem;">×</button></td>
+        </tr>
+      </tbody>
+    </table>
+    <button class="btn" onclick="addRow()" style="margin-top:12px;background:var(--card);color:var(--accent);border:1px solid var(--border);">+ Add Line Item</button>
+  </div>
+
+  <div class="card">
+    <h2>Tax & Discount</h2>
+    <div class="row">
+      <div class="form-group">
+        <label for="taxRate">Tax Rate (%)</label>
+        <input type="number" id="taxRate" value="0" min="0" max="100" step="0.1">
+      </div>
+      <div class="form-group">
+        <label for="discount">Discount (%)</label>
+        <input type="number" id="discount" value="0" min="0" max="100" step="0.1">
+      </div>
+    </div>
+    <div class="form-group">
+      <label for="currency">Currency</label>
+      <select id="currency">
+        <option value="€">EUR (€)</option>
+        <option value="$">USD ($)</option>
+        <option value="£">GBP (£)</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Invoice Summary</h2>
+    <div class="result-box" id="results">
+      <div class="line"><span>Subtotal:</span><span id="subtotal">€0.00</span></div>
+      <div class="line"><span>Discount:</span><span id="discountAmt">-€0.00</span></div>
+      <div class="line"><span>Tax:</span><span id="taxAmt">€0.00</span></div>
+      <div class="line total"><span>Total Due:</span><span id="total">€0.00</span></div>
+    </div>
+  </div>
+
+  <div class="email-capture">
+    <h2>Want a Professional Invoice Template?</h2>
+    <p style="color:var(--muted);margin-bottom:16px;">Get our full Invoice Template with payment tracking, status monitoring, and professional formatting. Plus 13 more templates.</p>
+    <form action="mailto:medinaskatter@gmail.com" method="get" enctype="text/plain" style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px;">
+      <input type="email" name="email" placeholder="your@email.com" required>
+      <button type="submit">Send me the templates</button>
+    </form>
+    <p style="color:var(--muted);font-size:0.8rem;margin-top:8px;">Or browse all templates at <a href="https://jordankulman.github.io/digital-templates-store/" style="color:var(--accent)">Digital Templates Store</a></p>
+  </div>
+
+  <div class="footer">
+    <p>Free Invoice Calculator by <a href="https://jordankulman.github.io/digital-templates-store/">Digital Templates Store</a></p>
+    <p>Need more? Check out our <a href="https://jordankulman.github.io/digital-templates-store/">14 professional templates</a> starting at €7.</p>
+  </div>
+</div>
+
+<script>
+function addRow() {
+  const tbody = document.getElementById('itemsBody');
+  const tr = document.createElement('tr');
+  tr.innerHTML = `
+    <td><input type="text" placeholder="Service description" style="width:100%;padding:8px;border-radius:6px;border:1px solid var(--border);background:var(--bg);color:var(--text);"></td>
+    <td><input type="number" value="1" min="1" style="width:60px;padding:8px;border-radius:6px;border:1px solid var(--border);background:var(--bg);color:var(--text);"></td>
+    <td><input type="number" value="0" min="0" step="0.01" style="width:90px;padding:8px;border-radius:6px;border:1px solid var(--border);background:var(--bg);color:var(--text);"></td>
+    <td class="item-total">€0.00</td>
+    <td><button onclick="removeRow(this)" style="background:none;border:none;color:#ef4444;cursor:pointer;font-size:1.2rem;">×</button></td>
+  `;
+  tbody.appendChild(tr);
+  attachListeners(tr);
+  calculate();
+}
+
+function removeRow(btn) {
+  const tr = btn.closest('tr');
+  if (document.querySelectorAll('#itemsBody tr').length > 1) {
+    tr.remove();
+    calculate();
+  }
+}
+
+function attachListeners(tr) {
+  const inputs = tr.querySelectorAll('input');
+  inputs.forEach(input => {
+    input.addEventListener('input', calculate);
+  });
+}
+
+function calculate() {
+  const currency = document.getElementById('currency').value;
+  const taxRate = parseFloat(document.getElementById('taxRate').value) || 0;
+  const discountRate = parseFloat(document.getElementById('discount').value) || 0;
+
+  let subtotal = 0;
+  document.querySelectorAll('#itemsBody tr').forEach(tr => {
+    const qty = parseFloat(tr.querySelector('td:nth-child(2) input').value) || 0;
+    const price = parseFloat(tr.querySelector('td:nth-child(3) input').value) || 0;
+    const total = qty * price;
+    tr.querySelector('.item-total').textContent = currency + total.toFixed(2);
+    subtotal += total;
+  });
+
+  const discountAmt = subtotal * (discountRate / 100);
+  const afterDiscount = subtotal - discountAmt;
+  const taxAmt = afterDiscount * (taxRate / 100);
+  const total = afterDiscount + taxAmt;
+
+  document.getElementById('subtotal').textContent = currency + subtotal.toFixed(2);
+  document.getElementById('discountAmt').textContent = '-' + currency + discountAmt.toFixed(2);
+  document.getElementById('taxAmt').textContent = currency + taxAmt.toFixed(2);
+  document.getElementById('total').textContent = currency + total.toFixed(2);
+}
+
+// Initialize
+document.querySelectorAll('#itemsBody tr').forEach(tr => attachListeners(tr));
+document.getElementById('taxRate').addEventListener('input', calculate);
+document.getElementById('discount').addEventListener('input', calculate);
+document.getElementById('currency').addEventListener('change', calculate);
+calculate();
+
+// Set default dates
+const today = new Date();
+document.getElementById('issueDate').value = today.toISOString().split('T')[0];
+const due = new Date(today);
+due.setDate(due.getDate() + 14);
+document.getElementById('dueDate').value = due.toISOString().split('T')[0];
+</script>
+</body>
+</html>
