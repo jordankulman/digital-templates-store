@@ -204,7 +204,7 @@ if(prop("Monthly Contribution") == 0, 0, (prop("Target Amount") - prop("Current 
 - Dashboard with charts and metrics
 - Conditional formatting for over-budget alerts
 
-**Price: €12** (or included in Complete Bundle €79)
+**Price: €12** (or included in Complete Bundle €99)
 
 ---
 

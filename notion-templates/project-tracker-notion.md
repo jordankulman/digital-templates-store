@@ -156,7 +156,7 @@ if(prop("Total Tasks") == 0, 0, prop("Done Tasks") / prop("Total Tasks") * 100)
 - Overdue task alerts
 - Progress formulas
 
-**Price: €12** (or included in Complete Bundle €79)
+**Price: €12** (or included in Complete Bundle €99)
 
 ---
 

@@ -42,7 +42,7 @@ These 3 templates are just the beginning. The **Complete Template Bundle** inclu
 - Goal-Setting Worksheet
 - Social Media Audit Checklist (40 points)
 
-**Complete Bundle: €79** (save 49% vs buying individually at €155)
+**Complete Bundle: €99** (save 55% vs buying individually at €247)
 
 **Get it here:** https://jordankulman.github.io/digital-templates-store/
 

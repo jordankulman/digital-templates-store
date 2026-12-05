@@ -34,10 +34,10 @@ A: Yes. All templates include lifetime updates. When we improve or add to a temp
 A: If you're a freelancer, start with the Invoice Template and Freelance Proposal Template. If you're managing personal finances, start with the Monthly Budget Tracker. If you're building a business, start with the One-Page Business Plan.
 
 **Q: Can I buy individual templates or only the bundle?**
-A: Both! Each template is available individually (€7–€15) or as part of the Complete Bundle (€79, saving ~49%).
+A: Both! Each template is available individually (€7–€15) or as part of the Complete Bundle (€99, saving ~55%).
 
 **Q: What's included in the Complete Bundle?**
-A: All 14 templates: Invoice, Budget Tracker, Content Calendar, SEO Checklist, Resume, Freelance Proposal, Business Plan, Habit Tracker, Email Templates Pack, Client Onboarding Checklist, Meeting Notes, Project Management Tracker, Goal-Setting Worksheet, and Social Media Audit Checklist.
+A: All 25 templates: Invoice, Budget Tracker, Content Calendar, SEO Checklist, Resume, Freelance Proposal, Business Plan, Habit Tracker, Email Templates Pack, Client Onboarding Checklist, Meeting Notes, Project Management Tracker, Goal-Setting Worksheet, Social Media Audit Checklist, Freelance Contract, Customer Persona, Pricing Strategy, Cold Email Outreach Pack, SOP, Competitor Analysis, Business Model Canvas, SWOT Analysis, Sales Funnel, KPI Dashboard, and Marketing Plan.
 
 **Q: Are there templates for [specific niche/industry]?**
 A: Currently, templates are general-purpose and work across industries. Niche-specific versions (e.g., real estate, fitness, consulting) are planned for future releases. Subscribe to our newsletter to be notified.

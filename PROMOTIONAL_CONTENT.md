@@ -9,11 +9,11 @@ Ready-to-use promotional content for every major platform. Copy, paste, and post
 
 ## 1. Reddit Posts
 
-### r/freelance — "I built 14 professional templates for freelancers"
-**Title:** I built 14 professional templates for freelancers (invoices, proposals, budgets, SEO checklists) — feedback welcome
+### r/freelance — "I built 25 professional templates for freelancers"
+**Title:** I built 25 professional templates for freelancers (invoices, proposals, budgets, SEO checklists) — feedback welcome
 
 **Body:**
-Hey r/freelance! I've been freelancing for a while and got tired of recreating the same documents from scratch. So I built a set of 14 professional templates covering everything from invoicing to SEO audits.
+Hey r/freelance! I've been freelancing for a while and got tired of recreating the same documents from scratch. So I built a set of 25 professional templates covering everything from invoicing to SEO audits.
 
 Here's what's included:
 - Invoice Template (with tax, discount, payment tracking)
@@ -33,7 +33,7 @@ Here's what's included:
 
 All are CSV/Markdown so they work in Excel, Google Sheets, Word, or any text editor. No subscriptions, no lock-in.
 
-Individual templates: €7–€15. Complete bundle: €79 (save 49%).
+Individual templates: €7–€15. Complete bundle: €99 (save 55%).
 
 I'd love feedback from fellow freelancers — what templates do you wish existed? What's missing from the current set?
 
@@ -41,7 +41,7 @@ Link: https://jordankulman.github.io/digital-templates-store/
 
 ---
 
-### r/productivity — "Free freelancer starter pack + 14 templates"
+### r/productivity — "Free freelancer starter pack + 25 templates"
 **Title:** I put together 14 productivity templates for freelancers and small businesses — free starter pack inside
 
 **Body:**
@@ -53,7 +53,7 @@ All editable in Excel/Google Sheets/Word. No subscriptions.
 
 **Free starter pack:** I'm giving away Invoice + Budget Tracker + Proposal templates free. Just email me and I'll send them.
 
-Full set: €79 for all 14 (vs €155 individually). Individual templates from €7.
+Full set: €99 for all 25 (vs €247 individually). Individual templates from €7.
 
 What productivity templates do you use that I should add next?
 
@@ -63,7 +63,7 @@ What productivity templates do you use that I should add next?
 **Title:** Looking for Notion template ideas — what do freelancers need most?
 
 **Body:**
-I've built 14 professional templates (invoices, budgets, calendars, checklists, proposals, etc.) in CSV/Markdown format. They work in Excel/Google Sheets/Word today.
+I've built 25 professional templates (invoices, budgets, calendars, checklists, proposals, etc.) in CSV/Markdown format. They work in Excel/Google Sheets/Word today.
 
 I'm considering converting them to Notion templates. What format would be most useful?
 - Database views?
@@ -81,13 +81,13 @@ Feedback appreciated! Current versions: https://jordankulman.github.io/digital-t
 
 ---
 
-### r/smallbusiness — "How I organized my small business with 14 templates"
+### r/smallbusiness — "How I organized my small business with 25 templates"
 **Title:** How I organized my small business operations with 14 simple templates (and saved 10+ hours/week)
 
 **Body:**
 When I started my small business, I was spending hours every week on admin: invoicing, budgeting, content planning, meeting notes, project tracking...
 
-I created 14 templates that cover the full business operations cycle:
+I created 25 templates that cover the full business operations cycle:
 
 **Finance:** Invoice Template, Monthly Budget Tracker
 **Marketing:** Social Media Content Calendar, SEO Audit Checklist, Social Media Audit Checklist
@@ -98,19 +98,19 @@ I created 14 templates that cover the full business operations cycle:
 
 Each is a simple, editable file — no software to learn, no subscriptions. Works in Excel, Google Sheets, Word, or any text editor.
 
-Full set: €79 (save 49% vs buying individually). Individual: €7–€15.
+Full set: €99 (save 55% vs buying individually). Individual: €7–€15.
 
 Happy to answer questions about how I use them in my workflow.
 
 ---
 
-### r/Entrepreneur — "Digital product launch: 14 templates, €0 upfront cost"
-**Title:** Launched a digital product store with €0 upfront cost — 14 templates, full marketing playbook included
+### r/Entrepreneur — "Digital product launch: 25 templates, €0 upfront cost"
+**Title:** Launched a digital product store with €0 upfront cost — 25 templates, full marketing playbook included
 
 **Body:**
 I built a digital templates store from scratch with zero upfront investment. Here's what I did:
 
-**Product:** 14 professional templates (invoices, budgets, calendars, checklists, proposals, business plans, etc.)
+**Product:** 25 professional templates (invoices, budgets, calendars, checklists, proposals, business plans, etc.)
 **Hosting:** GitHub Pages (free)
 **Payment:** USDC wallet + email-based invoicing
 **Marketing:** 30-day content calendar, email sequences, SEO strategy
@@ -132,7 +132,7 @@ Would love to hear from other digital product sellers — what's your best distr
 ## 2. Twitter/X Thread
 
 **Tweet 1:**
-I built 14 professional templates for freelancers and small businesses.
+I built 25 professional templates for freelancers and small businesses.
 
 Invoices. Budgets. Content calendars. SEO checklists. Proposals. Business plans. And more.
 
@@ -165,7 +165,7 @@ Here's what's inside 🧵
 **Tweet 6:**
 Pricing:
 - Individual: €7–€15
-- Complete bundle (all 14): €79 (save 49%)
+- Complete bundle (all 25): €99 (save 55%)
 - Starter bundle (3 templates): €19
 
 Pay with USDC or PayPal/bank transfer.
@@ -201,7 +201,7 @@ Personal: Resume/CV Template, Habit Tracker
 
 Each template is a simple, editable file — no software to learn, no subscriptions. Works in Excel, Google Sheets, Word, or any text editor.
 
-I'm sharing them because I know other freelancers face the same problem. The complete set is €79 (save 49% vs buying individually). Individual templates from €7.
+I'm sharing them because I know other freelancers face the same problem. The complete set is €99 (save 55% vs buying individually). Individual templates from €7.
 
 If you're a freelancer or small business owner drowning in admin, these might help.
 
@@ -238,8 +238,8 @@ What's the one document you wish you had a template for?
 **Board:** SEO & Digital Marketing
 
 ### Pin 5: Complete Bundle
-**Title:** Complete Freelancer Template Bundle — 14 Professional Templates (Save 49%)
-**Description:** All 14 professional templates in one bundle: invoices, budgets, content calendars, SEO checklists, proposals, business plans, email templates, and more. Works in Excel, Google Sheets, Word. Instant download. €79 (save 49%)
+**Title:** Complete Freelancer Template Bundle — 25 Professional Templates (Save 55%)
+**Description:** All 25 professional templates in one bundle: invoices, budgets, content calendars, SEO checklists, proposals, business plans, email templates, and more. Works in Excel, Google Sheets, Word. Instant download. €99 (save 55%)
 **Link:** https://jordankulman.github.io/digital-templates-store/#payment
 **Board:** Freelance Business Templates
 
@@ -258,14 +258,14 @@ Professional, ready-to-use digital templates for freelancers and small businesse
 
 All templates are CSV/Markdown — work in Excel, Google Sheets, Word, or any text editor. No subscriptions, no lock-in, no special software needed.
 
-Individual: €7–€15. Complete bundle: €79 (save 49%).
+Individual: €7–€15. Complete bundle: €99 (save 55%).
 
 ### First Comment (Maker)
 Hey Product Hunt! 👋
 
 I built this because I was tired of recreating the same documents every time I started a new freelance project.
 
-14 templates covering the full business operations cycle:
+25 templates covering the full business operations cycle:
 - Finance: Invoice, Budget Tracker
 - Marketing: Content Calendar, SEO Checklist, Social Media Audit
 - Sales: Proposal, Email Templates (15 emails)
@@ -285,7 +285,7 @@ Productivity, Freelance, Small Business, Templates, Digital Products
 **Title:** Launched a digital templates store with €0 upfront cost — here's the full playbook
 
 **Body:**
-**What I built:** 14 professional templates for freelancers and small businesses (invoices, budgets, calendars, checklists, proposals, etc.)
+**What I built:** 25 professional templates for freelancers and small businesses (invoices, budgets, calendars, checklists, proposals, etc.)
 
 **How I built it (€0 cost):**
 - Product: Created in CSV/Markdown (free tools)
@@ -325,10 +325,10 @@ Happy to answer questions or share the marketing playbook!
 
 ## 7. Hacker News Show HN
 
-**Title:** Show HN: 14 professional templates for freelancers (invoices, budgets, proposals, SEO)
+**Title:** Show HN: 25 professional templates for freelancers (invoices, budgets, proposals, SEO)
 
 **Body:**
-I built a set of 14 professional templates for freelancers and small businesses. They cover the full business operations cycle: invoicing, budgeting, content planning, SEO, proposals, business plans, email templates, onboarding, meeting notes, project tracking, goal setting, and more.
+I built a set of 25 professional templates for freelancers and small businesses. They cover the full business operations cycle: invoicing, budgeting, content planning, SEO, proposals, business plans, email templates, onboarding, meeting notes, project tracking, goal setting, and more.
 
 All templates are CSV/Markdown — they work in Excel, Google Sheets, Word, or any text editor. No subscriptions, no lock-in, no special software.
 
@@ -337,6 +337,6 @@ The store is hosted on GitHub Pages (free) and payments are via USDC or email-ba
 I'd appreciate feedback on:
 1. Which templates are most useful?
 2. What's missing?
-3. Is the pricing right? (€7-€15 individual, €79 bundle)
+3. Is the pricing right? (€7-€15 individual, €99 bundle)
 
 Link: https://jordankulman.github.io/digital-templates-store/

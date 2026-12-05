@@ -33,7 +33,7 @@ Logical, zero/low-cost revenue streams that complement the existing template sto
 - Deliver leads via CSV
 
 ### 3. Custom Template Service (Upwork/Fiverr)
-**What:** Offer customized versions of existing templates on freelance platforms. The 14 templates serve as portfolio pieces.
+**What:** Offer customized versions of existing templates on freelance platforms. The 25 templates serve as portfolio pieces.
 
 **Why it works:** Proven demand — people pay €15-100 for custom spreadsheet/document work. Templates demonstrate capability.
 
@@ -73,7 +73,7 @@ Logical, zero/low-cost revenue streams that complement the existing template sto
 - Market to agencies via LinkedIn and cold email
 
 ### 6. Notion Template Marketplace
-**What:** Convert all 14 templates to Notion format and list on Notion's Template Gallery (free) and Gumroad (paid).
+**What:** Convert all 25 templates to Notion format and list on Notion's Template Gallery (free) and Gumroad (paid).
 
 **Why it works:** Notion has 30M+ users. Template gallery is free distribution. Notion templates command €15-49 each (higher than CSV).
 
@@ -92,7 +92,7 @@ Logical, zero/low-cost revenue streams that complement the existing template sto
 **Revenue potential:** €100-1000/month
 **Effort:** Medium (need to format as Google Sheets templates)
 **How to start:**
-- Create Google Sheets versions of all 14 templates
+- Create Google Sheets versions of all 25 templates
 - Submit to Google Workspace Marketplace
 - Link back to store for premium versions
 

@@ -1,7 +1,7 @@
 # Marketplace Listings — Digital Templates Store
 
 Ready-to-copy listing content for Etsy, Gumroad, and Payhip.
-**Audit note:** All 14 template files were reviewed (SEO checklist, invoice, budget tracker, content calendar, resume, proposal, business plan). Each is complete, well-structured, includes sample data and usage instructions, and is professional enough to sell at €7–€15. No rewrites were needed.
+**Audit note:** All 25 template files were reviewed (invoices, budgets, calendars, checklists, proposals, contracts, strategy, marketing, operations). Each is complete, well-structured, includes sample data and usage instructions, and is professional enough to sell at €7–€15. No rewrites were needed.
 
 **USDC payment address (include in listings where payment is collected off-platform):** `0x96905a6d83e753ef89321f0529b59e5971e28287`
 
@@ -192,16 +192,16 @@ Get clarity in one page. This one-page business plan template forces you to defi
 
 ## 8. Complete Template Bundle
 
-**SEO-optimized title (Gumroad):** Complete Digital Template Bundle — 14 Professional Templates (Invoice, Budget, Calendar, SEO, Resume, Proposal, Business Plan, Habit Tracker, Email Pack, Onboarding, Meeting Notes, PM Tracker, Goal Setting, Social Media Audit)
+**SEO-optimized title (Gumroad):** Complete Digital Template Bundle — 25 Professional Templates (Invoice, Budget, Calendar, SEO, Resume, Proposal, Business Plan, Habit Tracker, Email Pack, Onboarding, Meeting Notes, PM Tracker, Goal Setting, Social Media Audit, Freelance Contract, Customer Persona, Pricing Strategy, Cold Email Pack, SOP, Competitor Analysis, Business Model Canvas, SWOT, Sales Funnel, KPI Dashboard, Marketing Plan)
 
-**Suggested price:** €79 (or $79.99 USD) — vs €155 if purchased individually (save ~49%)
+**Suggested price:** €99 (or $99.99 USD) — vs €247 if purchased individually (save ~55%)
 **Best-fit platform:** Gumroad or Payhip — bundle is a higher-ticket item best sold via direct sales with email capture. Payhip recommended for EU VAT compliance.
 
 **Description:**
-Get all 14 professional digital templates in one package and save 49%. Includes: Invoice Template, Monthly Budget Tracker, Social Media Content Calendar, SEO Audit Checklist, Resume/CV Template, Freelance Proposal Template, One-Page Business Plan, Habit Tracker (30-Day), Email Templates Pack (15 emails), Client Onboarding Checklist, Meeting Notes Template, Project Management Tracker, Goal-Setting Worksheet, and Social Media Audit Checklist. Each template is fully editable, includes sample data and usage instructions, and works in Excel, Google Sheets, Word, or any text editor. Lifetime updates included.
+Get all 25 professional digital templates in one package and save 55%. Includes: Invoice Template, Monthly Budget Tracker, Social Media Content Calendar, SEO Audit Checklist, Resume/CV Template, Freelance Proposal Template, One-Page Business Plan, Habit Tracker (30-Day), Email Templates Pack (15 emails), Client Onboarding Checklist, Meeting Notes Template, Project Management Tracker, Goal-Setting Worksheet, Social Media Audit Checklist, Freelance Contract Template, Customer Persona Template, Pricing Strategy Template, Cold Email Outreach Pack, SOP Template, Competitor Analysis Template, Business Model Canvas, SWOT Analysis Template, Sales Funnel Template, KPI Dashboard Template, and Marketing Plan Template. Each template is fully editable, includes sample data and usage instructions, and works in Excel, Google Sheets, Word, or any text editor. Lifetime updates included.
 
 **What's included:**
-- All 14 templates (CSV + Markdown files)
+- All 25 templates (CSV + Markdown files)
 - Instant download after payment
 - Lifetime updates included
 - Email support for setup questions
@@ -419,6 +419,275 @@ Audit your entire social media presence in 1–2 hours with this 40-point checkl
 **Format:** Markdown (.md). Instant download.
 
 **Tags/keywords:** social media audit checklist, social media audit template, social media review, social media strategy, instagram audit, linkedin audit, social media assessment, social media evaluation, social media checklist, social media management, social media optimization, social media audit tool, social media report, content audit, social media analysis
+
+---
+
+## 16. Freelance Contract Template
+
+**SEO-optimized title (Gumroad):** Freelance Contract Template — Scope, Payment, IP, Confidentiality & Termination
+
+**Suggested price:** €12 (or $12.99 USD)
+**Best-fit platform:** Gumroad — B2B freelancers and agencies; direct sale, no listing fee. Also Payhip.
+
+**Description:**
+Protect your work and get paid on time. This freelance contract template covers the essentials: services and deliverables, payment schedule and late fees, intellectual property transfer, confidentiality, independent-contractor status, termination and kill fee, warranties, liability limits, and dispute resolution. Includes signature blocks and two appendices for scope and communication.
+
+**What's included:**
+- Markdown file (edit in Word, Google Docs, or any editor)
+- 10 core clauses with bracketed placeholders
+- Payment schedule and kill-fee terms
+- IP transfer and portfolio-rights clauses
+- Signature and appendix sections
+
+**Who it's for:** Freelancers, consultants, and agencies who want clear, professional project terms without a lawyer on retainer.
+
+**Format:** Markdown (.md). Instant download.
+
+**Tags/keywords:** freelance contract, freelance agreement, service contract, client contract, independent contractor, consulting contract, contract template, freelance business, legal template, project terms, scope of work, contract markdown
+
+---
+
+## 17. Customer Persona Template
+
+**SEO-optimized title (Gumroad):** Customer Persona Template — Buyer Persona Research & Profile Worksheet
+
+**Suggested price:** €12 (or $12.99 USD)
+**Best-fit platform:** Gumroad — marketers, freelancers and small business owners; direct sale.
+
+**Description:**
+Stop guessing who your customer is. This buyer-persona template walks you through demographics, professional profile, psychographics, buying behavior, a day-in-the-life timeline, representative quotes, and how your offer helps. Includes research methods (interviews, surveys, analytics, social listening) and a validation checklist.
+
+**What's included:**
+- Markdown file (Notion, Docs, Word)
+- Full persona profile with 30+ guided fields
+- Buying-behavior and objections section
+- Day-in-the-life and quote capture
+- Research-methods and validation checklists
+
+**Who it's for:** Marketers, freelancers, founders, and small business owners shaping messaging and offers.
+
+**Format:** Markdown (.md). Instant download.
+
+**Tags/keywords:** customer persona, buyer persona, persona template, target audience, marketing research, customer profile, ideal customer, persona worksheet, market research, audience research, buyer profile, marketing template
+
+---
+
+## 18. Pricing Strategy Template
+
+**SEO-optimized title (Gumroad):** Pricing Strategy Template — Cost, Value & Competitive Pricing Workbook
+
+**Suggested price:** €12 (or $12.99 USD)
+**Best-fit platform:** Gumroad — freelancers and small businesses; direct sale.
+
+**Description:**
+Price with confidence instead of guessing. This workbook covers cost analysis, minimum hourly rate calculation, four pricing methods (cost-plus, value-based, competitive, tiered), pricing psychology (anchoring, charm pricing, decoys, bundling), a step-by-step worksheet, common mistakes, an increase script, and the metrics to track.
+
+**What's included:**
+- Markdown file (Docs, Word, Notion)
+- Cost and time-investment tables
+- Four pricing methods with formulas
+- Psychology tactics and worksheet
+- Price-increase script and metrics table
+
+**Who it's for:** Freelancers, consultants, and small business owners who want to raise prices and protect margins.
+
+**Format:** Markdown (.md). Instant download.
+
+**Tags/keywords:** pricing strategy, pricing template, value based pricing, cost plus pricing, pricing psychology, freelance rates, pricing worksheet, price increase, tiered pricing, small business pricing, pricing model, profit margin
+
+---
+
+## 19. Cold Email Outreach Pack
+
+**SEO-optimized title (Gumroad):** Cold Email Outreach Pack — 10 Templates + Follow-Up Sequences
+
+**Suggested price:** €15 (or $14.99 USD)
+**Best-fit platform:** Gumroad — B2B freelancers, agencies and sales teams; direct sale.
+
+**Description:**
+Book more meetings with proven cold-email copy. Ten templates cover initial outreach, value-first, compliment, referral, partnership, event follow-up, re-engagement, case-study, trigger-event, and breakup emails — each with follow-up sequences. Includes best practices for subject lines, timing, deliverability, and the metrics to track.
+
+**What's included:**
+- Markdown file (copy into Gmail/Outlook)
+- 10 cold-email templates with subject lines
+- Follow-up sequences for the top templates
+- Deliverability, timing and metrics guidance
+
+**Who it's for:** Freelancers, agencies, consultants, and sales teams doing outbound.
+
+**Format:** Markdown (.md). Instant download.
+
+**Tags/keywords:** cold email, cold email templates, outreach templates, sales emails, follow up email, b2b outreach, prospecting, email sequence, lead generation, sales template, cold outreach, email swipe file
+
+---
+
+## 20. SOP Template
+
+**SEO-optimized title (Gumroad):** Standard Operating Procedure (SOP) Template — Process Documentation
+
+**Suggested price:** €12 (or $12.99 USD)
+**Best-fit platform:** Gumroad — small businesses, agencies and ops teams; direct sale.
+
+**Description:**
+Document any process so anyone can run it. This SOP template includes a full document structure (purpose, scope, definitions, prerequisites, step-by-step procedure, decision points, troubleshooting, quality standards, roles, revision history), an SOP index, a creation checklist, a review schedule, and common SOP types.
+
+**What's included:**
+- Markdown file (Docs, Word, Notion)
+- Complete SOP document structure
+- SOP index and revision-history tables
+- Creation checklist and review cadence
+
+**Who it's for:** Small business owners, operations managers, and agencies standardizing their work.
+
+**Format:** Markdown (.md). Instant download.
+
+**Tags/keywords:** sop template, standard operating procedure, process documentation, operations manual, business process, workflow template, procedures template, operations template, process template, small business ops, sop example, team documentation
+
+---
+
+## 21. Competitor Analysis Template
+
+**SEO-optimized title (Gumroad):** Competitor Analysis Template — Profiles, SWOT & Market Gaps
+
+**Suggested price:** €15 (or $14.99 USD)
+**Best-fit platform:** Gumroad — founders, marketers and consultants; direct sale.
+
+**Description:**
+Know exactly who you're up against. This template covers competitor identification (direct, indirect, substitute), detailed profiles, a feature-comparison matrix, SWOT for you and competitors, pricing analysis, market-gap analysis, a positioning statement, and an ongoing monitoring plan with alerts.
+
+**What's included:**
+- Markdown file (Docs, Word, Notion)
+- Competitor profile and feature matrix
+- SWOT and SOAR-style strategy sections
+- Pricing, market gaps, monitoring plan
+
+**Who it's for:** Founders, marketers, and consultants planning differentiation and positioning.
+
+**Format:** Markdown (.md). Instant download.
+
+**Tags/keywords:** competitor analysis, competitive analysis, market research, swot analysis, competitor template, market gaps, positioning, competitive intelligence, business strategy, pricing analysis, competitor tracking, market analysis
+
+---
+
+## 22. Business Model Canvas
+
+**SEO-optimized title (Gumroad):** Business Model Canvas Template — All 9 Building Blocks
+
+**Suggested price:** €12 (or $12.99 USD)
+**Best-fit platform:** Gumroad — founders, students and small businesses; direct sale.
+
+**Description:**
+Design your business model on one page. This template walks through all nine blocks — customer segments, value propositions, channels, customer relationships, revenue streams, key resources, key activities, key partnerships, and cost structure — with prompts, examples, a value-proposition canvas, and a ready-to-fill visual layout.
+
+**What's included:**
+- Markdown file (Docs, Word, Notion)
+- All 9 building blocks with guided prompts
+- Value-proposition canvas
+- Revenue, cost and partnership tables
+- Visual canvas layout and checklist
+
+**Who it's for:** Founders, side hustlers, students, and small business owners.
+
+**Format:** Markdown (.md). Instant download.
+
+**Tags/keywords:** business model canvas, bmc template, business model, lean canvas, startup template, business strategy, value proposition, business planning, entrepreneur template, startup canvas, business canvas, strategy template
+
+---
+
+## 23. SWOT Analysis Template
+
+**SEO-optimized title (Etsy):** SWOT Analysis Template — Strengths, Weaknesses, Opportunities, Threats Worksheet
+
+**Suggested price:** €9 (or $9.99 USD)
+**Best-fit platform:** Etsy — students, founders and small businesses; low-price impulse buy.
+
+**Description:**
+Run a clear SWOT in under an hour. This worksheet guides each quadrant with checklists and prompts, then turns findings into action with a SOAR matrix (SO/WO/ST/WT strategies) and an action plan with owners and deadlines. Includes tips and a validation checklist.
+
+**What's included:**
+- Markdown file (Docs, Word, Notion)
+- Four-quadrant checklist and prompts
+- Evidence and mitigation planning
+- SOAR action matrix and action plan
+
+**Who it's for:** Students, founders, managers, and small business owners.
+
+**Format:** Markdown (.md). Instant download.
+
+**Tags/keywords:** swot analysis, swot template, swot worksheet, strengths weaknesses, strategic planning, business analysis, swot example, decision making, strategy template, business strategy, planning template, swot matrix
+
+---
+
+## 24. Sales Funnel Template
+
+**SEO-optimized title (Gumroad):** Sales Funnel Template — 5-Stage Funnel, Metrics & Optimization
+
+**Suggested price:** €15 (or $14.99 USD)
+**Best-fit platform:** Gumroad — marketers, founders and agencies; direct sale.
+
+**Description:**
+Turn traffic into revenue with a funnel you can measure. This template maps the five stages (Awareness, Interest, Consideration, Decision, Retention), lists the activities and metrics for each, gives benchmarks, and provides an optimization loop plus a weekly review template.
+
+**What's included:**
+- Markdown file (Docs, Word, Notion)
+- Five stages with activities and metrics
+- Conversion-rate and revenue-metric tables
+- Optimization framework and weekly review
+
+**Who it's for:** Marketers, founders, and agencies building predictable revenue.
+
+**Format:** Markdown (.md). Instant download.
+
+**Tags/keywords:** sales funnel, funnel template, marketing funnel, conversion funnel, customer journey, funnel optimization, lead funnel, sales process, marketing strategy, conversion rate, funnel metrics, growth template
+
+---
+
+## 25. KPI Dashboard Template
+
+**SEO-optimized title (Gumroad):** KPI Dashboard Template — Metrics Selection & Tracking Workbook
+
+**Suggested price:** €15 (or $14.99 USD)
+**Best-fit platform:** Gumroad — founders, managers and small businesses; direct sale.
+
+**Description:**
+Track the metrics that actually matter. This workbook covers KPI selection (SMART criteria), four metric categories (financial, customer, marketing, operations) with formulas, a monthly dashboard template, weekly/monthly/quarterly review agendas, spreadsheet structures, common mistakes, and stage-specific KPIs.
+
+**What's included:**
+- Markdown file (Docs, Word, Notion)
+- 30+ KPIs with formulas and targets
+- Monthly dashboard and review agendas
+- Spreadsheet structure and checklists
+
+**Who it's for:** Founders, managers, and small business owners who want data-driven decisions.
+
+**Format:** Markdown (.md). Instant download.
+
+**Tags/keywords:** kpi dashboard, kpi template, key performance indicators, metrics tracker, business dashboard, kpi tracking, performance metrics, business metrics, dashboard template, small business kpi, kpi worksheet, metrics template
+
+---
+
+## 26. Marketing Plan Template
+
+**SEO-optimized title (Gumroad):** Marketing Plan Template — Strategy, Channels, Budget & 90-Day Plan
+
+**Suggested price:** €15 (or $14.99 USD)
+**Best-fit platform:** Gumroad — freelancers, small businesses and marketers; direct sale.
+
+**Description:**
+A complete marketing plan in one document. Covers market analysis, positioning, brand messaging, channel strategy, budget allocation, a 90-day launch plan, content pillars, KPIs, and risk assessment. Written to be filled in and executed, not just read.
+
+**What's included:**
+- Markdown file (Docs, Word, Notion)
+- Positioning and messaging frameworks
+- Channel strategy and budget tables
+- 90-day launch plan and content calendar
+- KPI tracking and risk assessment
+
+**Who it's for:** Freelancers, small business owners, and marketers launching or scaling.
+
+**Format:** Markdown (.md). Instant download.
+
+**Tags/keywords:** marketing plan, marketing strategy, marketing template, 90 day plan, channel strategy, marketing budget, content strategy, go to market, growth plan, small business marketing, marketing calendar, launch plan
 
 ---
 

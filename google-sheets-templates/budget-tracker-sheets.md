@@ -147,7 +147,7 @@ In any cell: `=SPARKLINE(B2:B13, {"charttype","line";"color","#38bdf8"})`
 - Chart-ready data
 - Data validation dropdowns
 
-**Price: €12** (or included in Complete Bundle €79)
+**Price: €12** (or included in Complete Bundle €99)
 
 ---
 

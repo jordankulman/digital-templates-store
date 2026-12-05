@@ -1,6 +1,6 @@
 # Niche-Specific Template Bundles
 
-Repackage existing 14 templates for specific audiences. Each bundle uses the same files with niche-specific descriptions, examples, and marketing. Higher conversion than generic bundles.
+Repackage existing 25 templates for specific audiences. Each bundle uses the same files with niche-specific descriptions, examples, and marketing. Higher conversion than generic bundles.
 
 ---
 

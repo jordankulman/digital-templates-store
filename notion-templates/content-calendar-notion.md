@@ -180,7 +180,7 @@ if(prop("Reach") == 0, 0, prop("Engagement") / prop("Reach") * 100)
 - Dashboard with metrics
 - Content workflow guide
 
-**Price: €9** (or included in Complete Bundle €79)
+**Price: €9** (or included in Complete Bundle €99)
 
 ---
 

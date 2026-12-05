@@ -111,7 +111,7 @@ The Business Model Canvas is a strategic management tool that lets you visualize
 | Stream | Type | Price | % of Total Revenue |
 |--------|------|-------|-------------------|
 | Template sales | Asset sale | €7-€15 | 40% |
-| Bundle sales | Asset sale | €79 | 35% |
+| Bundle sales | Asset sale | €99 | 35% |
 | Custom services | Service fee | €50-€200 | 15% |
 | White-label | Licensing | €299-€999 | 10% |
 
@@ -219,7 +219,7 @@ The Business Model Canvas is a strategic management tool that lets you visualize
 │           COST STRUCTURE          │              REVENUE STREAMS                       │
 │                                   │                                                    │
 │  • Hosting: €0                    │  • Template sales: €7-15                           │
-│  • Domain: €10-15/mo              │  • Bundles: €79                                    │
+│  • Domain: €10-15/mo              │  • Bundles: €99                                    │
 │  • Payment fees: 3-5%             │  • Custom services: €50-200                        │
 │  • Marketing: €0-50/mo            │  • White-label: €299-999                           │
 │  • Time: Creator's hours          │  • Subscriptions: €9-15/mo                         │

@@ -103,7 +103,7 @@ prop("Total Billed") - prop("Total Paid")
 - Dashboard with key metrics
 - All formulas ready to use
 
-**Price: €9** (or included in Complete Bundle €79)
+**Price: €9** (or included in Complete Bundle €99)
 
 ---
 
