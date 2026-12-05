@@ -79,6 +79,13 @@
   .email-capture button { padding:12px 24px; background:var(--green); color:#0f172a; font-weight:600; border:none; border-radius:8px; cursor:pointer; font-size:1rem; }
   .email-capture button:hover { opacity:0.9; }
   @media(max-width:600px){ header h1{font-size:1.9rem;} .email-capture input{max-width:100%;} }
+
+  .order-fallback { margin-top:10px; font-size:0.78rem; color:var(--muted); line-height:1.5; }
+  .order-summary { display:inline-block; user-select:text; background:#0f172a; padding:2px 6px; border-radius:4px; }
+  .order-fallback button { background:#0f172a; color:var(--accent); border:1px solid var(--border); border-radius:6px; padding:3px 8px; font-size:0.75rem; cursor:pointer; margin:6px 6px 0 0; }
+  .order-fallback button:hover, .order-fallback button:focus { border-color:var(--accent); outline:none; }
+  .copy-confirm { color:var(--green); font-weight:600; margin-left:6px; }
+
 </style>
 </head>
 <body>
@@ -104,6 +111,7 @@
           <p>Professional invoice with line items, tax, discount, and payment status tracking. CSV/Excel ready.</p>
           <div class="meta"><span class="price">€9</span><span class="tag">Spreadsheet</span></div>
           <a class="cta-buy" href="mailto:medinaskatter@gmail.com?subject=Order%3A%20Invoice%20Template%20%28%E2%82%AC9%29&body=Hi%2C%20I%20would%20like%20to%20order%20the%20%22Invoice%20Template%22%20template%20%28%E2%82%AC9%29.%0A%0APlease%20reply%20with%20payment%20instructions%20%28USDC%20%2F%20PayPal%20%2F%20bank%20transfer%29%20and%20the%20download%20link.%0A%0AName%3A%0APreferred%20payment%20method%3A%0A">Order — €9</a>
+          <p class="order-fallback"><span class="order-summary">Invoice Template — €9 — Qty 1 — pay medinaskatter@gmail.com</span><br><button type="button" class="copy-order" data-name="Invoice Template" data-price="9">Copy order details</button> <button type="button" class="copy-email">Copy email address</button><span class="copy-confirm" role="status" aria-live="polite"></span></p>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">💰</div>
@@ -111,6 +119,7 @@
           <p>Track income and expenses by category across 12 months with variance analysis.</p>
           <div class="meta"><span class="price">€12</span><span class="tag">Spreadsheet</span></div>
           <a class="cta-buy" href="mailto:medinaskatter@gmail.com?subject=Order%3A%20Monthly%20Budget%20Tracker%20%28%E2%82%AC12%29&body=Hi%2C%20I%20would%20like%20to%20order%20the%20%22Monthly%20Budget%20Tracker%22%20template%20%28%E2%82%AC12%29.%0A%0APlease%20reply%20with%20payment%20instructions%20%28USDC%20%2F%20PayPal%20%2F%20bank%20transfer%29%20and%20the%20download%20link.%0A%0AName%3A%0APreferred%20payment%20method%3A%0A">Order — €12</a>
+          <p class="order-fallback"><span class="order-summary">Monthly Budget Tracker — €12 — Qty 1 — pay medinaskatter@gmail.com</span><br><button type="button" class="copy-order" data-name="Monthly Budget Tracker" data-price="12">Copy order details</button> <button type="button" class="copy-email">Copy email address</button><span class="copy-confirm" role="status" aria-live="polite"></span></p>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">📅</div>
@@ -118,6 +127,7 @@
           <p>Plan, draft, and schedule posts across platforms with status tracking.</p>
           <div class="meta"><span class="price">€9</span><span class="tag">Spreadsheet</span></div>
           <a class="cta-buy" href="mailto:medinaskatter@gmail.com?subject=Order%3A%20Social%20Media%20Content%20Calendar%20%28%E2%82%AC9%29&body=Hi%2C%20I%20would%20like%20to%20order%20the%20%22Social%20Media%20Content%20Calendar%22%20template%20%28%E2%82%AC9%29.%0A%0APlease%20reply%20with%20payment%20instructions%20%28USDC%20%2F%20PayPal%20%2F%20bank%20transfer%29%20and%20the%20download%20link.%0A%0AName%3A%0APreferred%20payment%20method%3A%0A">Order — €9</a>
+          <p class="order-fallback"><span class="order-summary">Social Media Content Calendar — €9 — Qty 1 — pay medinaskatter@gmail.com</span><br><button type="button" class="copy-order" data-name="Social Media Content Calendar" data-price="9">Copy order details</button> <button type="button" class="copy-email">Copy email address</button><span class="copy-confirm" role="status" aria-live="polite"></span></p>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">🔍</div>
@@ -125,6 +135,7 @@
           <p>Comprehensive 60+ item SEO checklist: technical, on-page, keywords, off-page, local.</p>
           <div class="meta"><span class="price">€15</span><span class="tag">Checklist</span></div>
           <a class="cta-buy" href="mailto:medinaskatter@gmail.com?subject=Order%3A%20SEO%20Audit%20Checklist%20%28%E2%82%AC15%29&body=Hi%2C%20I%20would%20like%20to%20order%20the%20%22SEO%20Audit%20Checklist%22%20template%20%28%E2%82%AC15%29.%0A%0APlease%20reply%20with%20payment%20instructions%20%28USDC%20%2F%20PayPal%20%2F%20bank%20transfer%29%20and%20the%20download%20link.%0A%0AName%3A%0APreferred%20payment%20method%3A%0A">Order — €15</a>
+          <p class="order-fallback"><span class="order-summary">SEO Audit Checklist — €15 — Qty 1 — pay medinaskatter@gmail.com</span><br><button type="button" class="copy-order" data-name="SEO Audit Checklist" data-price="15">Copy order details</button> <button type="button" class="copy-email">Copy email address</button><span class="copy-confirm" role="status" aria-live="polite"></span></p>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">📄</div>
@@ -132,6 +143,7 @@
           <p>ATS-friendly resume with professional summary, skills, experience, and education sections.</p>
           <div class="meta"><span class="price">€7</span><span class="tag">Document</span></div>
           <a class="cta-buy" href="mailto:medinaskatter@gmail.com?subject=Order%3A%20Resume%20%2F%20CV%20Template%20%28%E2%82%AC7%29&body=Hi%2C%20I%20would%20like%20to%20order%20the%20%22Resume%20%2F%20CV%20Template%22%20template%20%28%E2%82%AC7%29.%0A%0APlease%20reply%20with%20payment%20instructions%20%28USDC%20%2F%20PayPal%20%2F%20bank%20transfer%29%20and%20the%20download%20link.%0A%0AName%3A%0APreferred%20payment%20method%3A%0A">Order — €7</a>
+          <p class="order-fallback"><span class="order-summary">Resume / CV Template — €7 — Qty 1 — pay medinaskatter@gmail.com</span><br><button type="button" class="copy-order" data-name="Resume / CV Template" data-price="7">Copy order details</button> <button type="button" class="copy-email">Copy email address</button><span class="copy-confirm" role="status" aria-live="polite"></span></p>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">🤝</div>
@@ -139,6 +151,7 @@
           <p>Win more clients with a structured proposal: scope, timeline, pricing, terms.</p>
           <div class="meta"><span class="price">€12</span><span class="tag">Document</span></div>
           <a class="cta-buy" href="mailto:medinaskatter@gmail.com?subject=Order%3A%20Freelance%20Proposal%20Template%20%28%E2%82%AC12%29&body=Hi%2C%20I%20would%20like%20to%20order%20the%20%22Freelance%20Proposal%20Template%22%20template%20%28%E2%82%AC12%29.%0A%0APlease%20reply%20with%20payment%20instructions%20%28USDC%20%2F%20PayPal%20%2F%20bank%20transfer%29%20and%20the%20download%20link.%0A%0AName%3A%0APreferred%20payment%20method%3A%0A">Order — €12</a>
+          <p class="order-fallback"><span class="order-summary">Freelance Proposal Template — €12 — Qty 1 — pay medinaskatter@gmail.com</span><br><button type="button" class="copy-order" data-name="Freelance Proposal Template" data-price="12">Copy order details</button> <button type="button" class="copy-email">Copy email address</button><span class="copy-confirm" role="status" aria-live="polite"></span></p>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">📊</div>
@@ -146,6 +159,7 @@
           <p>Clarity in one page: problem, solution, market, revenue, metrics, risks, milestones.</p>
           <div class="meta"><span class="price">€15</span><span class="tag">Document</span></div>
           <a class="cta-buy" href="mailto:medinaskatter@gmail.com?subject=Order%3A%20One-Page%20Business%20Plan%20%28%E2%82%AC15%29&body=Hi%2C%20I%20would%20like%20to%20order%20the%20%22One-Page%20Business%20Plan%22%20template%20%28%E2%82%AC15%29.%0A%0APlease%20reply%20with%20payment%20instructions%20%28USDC%20%2F%20PayPal%20%2F%20bank%20transfer%29%20and%20the%20download%20link.%0A%0AName%3A%0APreferred%20payment%20method%3A%0A">Order — €15</a>
+          <p class="order-fallback"><span class="order-summary">One-Page Business Plan — €15 — Qty 1 — pay medinaskatter@gmail.com</span><br><button type="button" class="copy-order" data-name="One-Page Business Plan" data-price="15">Copy order details</button> <button type="button" class="copy-email">Copy email address</button><span class="copy-confirm" role="status" aria-live="polite"></span></p>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">✅</div>
@@ -153,6 +167,7 @@
           <p>Track up to 10 habits daily with weekly summaries and monthly completion scores.</p>
           <div class="meta"><span class="price">€9</span><span class="tag">Spreadsheet</span></div>
           <a class="cta-buy" href="mailto:medinaskatter@gmail.com?subject=Order%3A%20Habit%20Tracker%20%2830-Day%29%20%28%E2%82%AC9%29&body=Hi%2C%20I%20would%20like%20to%20order%20the%20%22Habit%20Tracker%20%2830-Day%29%22%20template%20%28%E2%82%AC9%29.%0A%0APlease%20reply%20with%20payment%20instructions%20%28USDC%20%2F%20PayPal%20%2F%20bank%20transfer%29%20and%20the%20download%20link.%0A%0AName%3A%0APreferred%20payment%20method%3A%0A">Order — €9</a>
+          <p class="order-fallback"><span class="order-summary">Habit Tracker (30-Day) — €9 — Qty 1 — pay medinaskatter@gmail.com</span><br><button type="button" class="copy-order" data-name="Habit Tracker (30-Day)" data-price="9">Copy order details</button> <button type="button" class="copy-email">Copy email address</button><span class="copy-confirm" role="status" aria-live="polite"></span></p>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">✉️</div>
@@ -160,6 +175,7 @@
           <p>15 professional emails: outreach, proposals, onboarding, updates, invoicing, follow-ups.</p>
           <div class="meta"><span class="price">€15</span><span class="tag">Document</span></div>
           <a class="cta-buy" href="mailto:medinaskatter@gmail.com?subject=Order%3A%20Email%20Templates%20Pack%20%28%E2%82%AC15%29&body=Hi%2C%20I%20would%20like%20to%20order%20the%20%22Email%20Templates%20Pack%22%20template%20%28%E2%82%AC15%29.%0A%0APlease%20reply%20with%20payment%20instructions%20%28USDC%20%2F%20PayPal%20%2F%20bank%20transfer%29%20and%20the%20download%20link.%0A%0AName%3A%0APreferred%20payment%20method%3A%0A">Order — €15</a>
+          <p class="order-fallback"><span class="order-summary">Email Templates Pack — €15 — Qty 1 — pay medinaskatter@gmail.com</span><br><button type="button" class="copy-order" data-name="Email Templates Pack" data-price="15">Copy order details</button> <button type="button" class="copy-email">Copy email address</button><span class="copy-confirm" role="status" aria-live="polite"></span></p>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">🚀</div>
@@ -167,6 +183,7 @@
           <p>Step-by-step onboarding: pre-kickoff, kickoff agenda, first week, first month.</p>
           <div class="meta"><span class="price">€12</span><span class="tag">Checklist</span></div>
           <a class="cta-buy" href="mailto:medinaskatter@gmail.com?subject=Order%3A%20Client%20Onboarding%20Checklist%20%28%E2%82%AC12%29&body=Hi%2C%20I%20would%20like%20to%20order%20the%20%22Client%20Onboarding%20Checklist%22%20template%20%28%E2%82%AC12%29.%0A%0APlease%20reply%20with%20payment%20instructions%20%28USDC%20%2F%20PayPal%20%2F%20bank%20transfer%29%20and%20the%20download%20link.%0A%0AName%3A%0APreferred%20payment%20method%3A%0A">Order — €12</a>
+          <p class="order-fallback"><span class="order-summary">Client Onboarding Checklist — €12 — Qty 1 — pay medinaskatter@gmail.com</span><br><button type="button" class="copy-order" data-name="Client Onboarding Checklist" data-price="12">Copy order details</button> <button type="button" class="copy-email">Copy email address</button><span class="copy-confirm" role="status" aria-live="polite"></span></p>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">📝</div>
@@ -174,6 +191,7 @@
           <p>Capture decisions, action items, and follow-ups for any meeting type.</p>
           <div class="meta"><span class="price">€7</span><span class="tag">Document</span></div>
           <a class="cta-buy" href="mailto:medinaskatter@gmail.com?subject=Order%3A%20Meeting%20Notes%20Template%20%28%E2%82%AC7%29&body=Hi%2C%20I%20would%20like%20to%20order%20the%20%22Meeting%20Notes%20Template%22%20template%20%28%E2%82%AC7%29.%0A%0APlease%20reply%20with%20payment%20instructions%20%28USDC%20%2F%20PayPal%20%2F%20bank%20transfer%29%20and%20the%20download%20link.%0A%0AName%3A%0APreferred%20payment%20method%3A%0A">Order — €7</a>
+          <p class="order-fallback"><span class="order-summary">Meeting Notes Template — €7 — Qty 1 — pay medinaskatter@gmail.com</span><br><button type="button" class="copy-order" data-name="Meeting Notes Template" data-price="7">Copy order details</button> <button type="button" class="copy-email">Copy email address</button><span class="copy-confirm" role="status" aria-live="polite"></span></p>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">📋</div>
@@ -181,6 +199,7 @@
           <p>21-task tracker with milestones, dashboard, team roster, and formulas.</p>
           <div class="meta"><span class="price">€12</span><span class="tag">Spreadsheet</span></div>
           <a class="cta-buy" href="mailto:medinaskatter@gmail.com?subject=Order%3A%20Project%20Management%20Tracker%20%28%E2%82%AC12%29&body=Hi%2C%20I%20would%20like%20to%20order%20the%20%22Project%20Management%20Tracker%22%20template%20%28%E2%82%AC12%29.%0A%0APlease%20reply%20with%20payment%20instructions%20%28USDC%20%2F%20PayPal%20%2F%20bank%20transfer%29%20and%20the%20download%20link.%0A%0AName%3A%0APreferred%20payment%20method%3A%0A">Order — €12</a>
+          <p class="order-fallback"><span class="order-summary">Project Management Tracker — €12 — Qty 1 — pay medinaskatter@gmail.com</span><br><button type="button" class="copy-order" data-name="Project Management Tracker" data-price="12">Copy order details</button> <button type="button" class="copy-email">Copy email address</button><span class="copy-confirm" role="status" aria-live="polite"></span></p>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">🎯</div>
@@ -188,6 +207,7 @@
           <p>SMART goals, 90-day action plan, obstacle planning, weekly check-ins.</p>
           <div class="meta"><span class="price">€9</span><span class="tag">Worksheet</span></div>
           <a class="cta-buy" href="mailto:medinaskatter@gmail.com?subject=Order%3A%20Goal-Setting%20Worksheet%20%28%E2%82%AC9%29&body=Hi%2C%20I%20would%20like%20to%20order%20the%20%22Goal-Setting%20Worksheet%22%20template%20%28%E2%82%AC9%29.%0A%0APlease%20reply%20with%20payment%20instructions%20%28USDC%20%2F%20PayPal%20%2F%20bank%20transfer%29%20and%20the%20download%20link.%0A%0AName%3A%0APreferred%20payment%20method%3A%0A">Order — €9</a>
+          <p class="order-fallback"><span class="order-summary">Goal-Setting Worksheet — €9 — Qty 1 — pay medinaskatter@gmail.com</span><br><button type="button" class="copy-order" data-name="Goal-Setting Worksheet" data-price="9">Copy order details</button> <button type="button" class="copy-email">Copy email address</button><span class="copy-confirm" role="status" aria-live="polite"></span></p>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">📱</div>
@@ -195,6 +215,7 @@
           <p>40-point audit: profiles, content, engagement, competitors, analytics.</p>
           <div class="meta"><span class="price">€12</span><span class="tag">Checklist</span></div>
           <a class="cta-buy" href="mailto:medinaskatter@gmail.com?subject=Order%3A%20Social%20Media%20Audit%20Checklist%20%28%E2%82%AC12%29&body=Hi%2C%20I%20would%20like%20to%20order%20the%20%22Social%20Media%20Audit%20Checklist%22%20template%20%28%E2%82%AC12%29.%0A%0APlease%20reply%20with%20payment%20instructions%20%28USDC%20%2F%20PayPal%20%2F%20bank%20transfer%29%20and%20the%20download%20link.%0A%0AName%3A%0APreferred%20payment%20method%3A%0A">Order — €12</a>
+          <p class="order-fallback"><span class="order-summary">Social Media Audit Checklist — €12 — Qty 1 — pay medinaskatter@gmail.com</span><br><button type="button" class="copy-order" data-name="Social Media Audit Checklist" data-price="12">Copy order details</button> <button type="button" class="copy-email">Copy email address</button><span class="copy-confirm" role="status" aria-live="polite"></span></p>
         </article>
 
         <article class="card">
@@ -203,6 +224,7 @@
           <p>Professional freelance contract: scope, payment, IP, confidentiality, termination. Ready to customize.</p>
           <div class="meta"><span class="price">€12</span><span class="tag">Document</span></div>
           <a class="cta-buy" href="mailto:medinaskatter@gmail.com?subject=Order%3A%20Freelance%20Contract%20Template%20%28%E2%82%AC12%29&body=Hi%2C%20I%20would%20like%20to%20order%20the%20%22Freelance%20Contract%20Template%22%20template%20%28%E2%82%AC12%29.%0A%0APlease%20reply%20with%20payment%20instructions%20%28USDC%20%2F%20PayPal%20%2F%20bank%20transfer%29%20and%20the%20download%20link.%0A%0AName%3A%0APreferred%20payment%20method%3A%0A">Order — €12</a>
+          <p class="order-fallback"><span class="order-summary">Freelance Contract Template — €12 — Qty 1 — pay medinaskatter@gmail.com</span><br><button type="button" class="copy-order" data-name="Freelance Contract Template" data-price="12">Copy order details</button> <button type="button" class="copy-email">Copy email address</button><span class="copy-confirm" role="status" aria-live="polite"></span></p>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">👤</div>
@@ -210,6 +232,7 @@
           <p>Buyer persona with demographics, psychographics, buying behavior, and research methods.</p>
           <div class="meta"><span class="price">€12</span><span class="tag">Document</span></div>
           <a class="cta-buy" href="mailto:medinaskatter@gmail.com?subject=Order%3A%20Customer%20Persona%20Template%20%28%E2%82%AC12%29&body=Hi%2C%20I%20would%20like%20to%20order%20the%20%22Customer%20Persona%20Template%22%20template%20%28%E2%82%AC12%29.%0A%0APlease%20reply%20with%20payment%20instructions%20%28USDC%20%2F%20PayPal%20%2F%20bank%20transfer%29%20and%20the%20download%20link.%0A%0AName%3A%0APreferred%20payment%20method%3A%0A">Order — €12</a>
+          <p class="order-fallback"><span class="order-summary">Customer Persona Template — €12 — Qty 1 — pay medinaskatter@gmail.com</span><br><button type="button" class="copy-order" data-name="Customer Persona Template" data-price="12">Copy order details</button> <button type="button" class="copy-email">Copy email address</button><span class="copy-confirm" role="status" aria-live="polite"></span></p>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">💵</div>
@@ -217,6 +240,7 @@
           <p>Cost-plus, value-based, competitive pricing with psychology tactics and worksheets.</p>
           <div class="meta"><span class="price">€12</span><span class="tag">Document</span></div>
           <a class="cta-buy" href="mailto:medinaskatter@gmail.com?subject=Order%3A%20Pricing%20Strategy%20Template%20%28%E2%82%AC12%29&body=Hi%2C%20I%20would%20like%20to%20order%20the%20%22Pricing%20Strategy%20Template%22%20template%20%28%E2%82%AC12%29.%0A%0APlease%20reply%20with%20payment%20instructions%20%28USDC%20%2F%20PayPal%20%2F%20bank%20transfer%29%20and%20the%20download%20link.%0A%0AName%3A%0APreferred%20payment%20method%3A%0A">Order — €12</a>
+          <p class="order-fallback"><span class="order-summary">Pricing Strategy Template — €12 — Qty 1 — pay medinaskatter@gmail.com</span><br><button type="button" class="copy-order" data-name="Pricing Strategy Template" data-price="12">Copy order details</button> <button type="button" class="copy-email">Copy email address</button><span class="copy-confirm" role="status" aria-live="polite"></span></p>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">📧</div>
@@ -224,6 +248,7 @@
           <p>10 cold email templates + follow-up sequences for B2B sales and client acquisition.</p>
           <div class="meta"><span class="price">€15</span><span class="tag">Document</span></div>
           <a class="cta-buy" href="mailto:medinaskatter@gmail.com?subject=Order%3A%20Cold%20Email%20Outreach%20Pack%20%28%E2%82%AC15%29&body=Hi%2C%20I%20would%20like%20to%20order%20the%20%22Cold%20Email%20Outreach%20Pack%22%20template%20%28%E2%82%AC15%29.%0A%0APlease%20reply%20with%20payment%20instructions%20%28USDC%20%2F%20PayPal%20%2F%20bank%20transfer%29%20and%20the%20download%20link.%0A%0AName%3A%0APreferred%20payment%20method%3A%0A">Order — €15</a>
+          <p class="order-fallback"><span class="order-summary">Cold Email Outreach Pack — €15 — Qty 1 — pay medinaskatter@gmail.com</span><br><button type="button" class="copy-order" data-name="Cold Email Outreach Pack" data-price="15">Copy order details</button> <button type="button" class="copy-email">Copy email address</button><span class="copy-confirm" role="status" aria-live="polite"></span></p>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">📋</div>
@@ -231,6 +256,7 @@
           <p>Standard Operating Procedures with process documentation, checklists, and review schedule.</p>
           <div class="meta"><span class="price">€12</span><span class="tag">Document</span></div>
           <a class="cta-buy" href="mailto:medinaskatter@gmail.com?subject=Order%3A%20SOP%20Template%20%28%E2%82%AC12%29&body=Hi%2C%20I%20would%20like%20to%20order%20the%20%22SOP%20Template%22%20template%20%28%E2%82%AC12%29.%0A%0APlease%20reply%20with%20payment%20instructions%20%28USDC%20%2F%20PayPal%20%2F%20bank%20transfer%29%20and%20the%20download%20link.%0A%0AName%3A%0APreferred%20payment%20method%3A%0A">Order — €12</a>
+          <p class="order-fallback"><span class="order-summary">SOP Template — €12 — Qty 1 — pay medinaskatter@gmail.com</span><br><button type="button" class="copy-order" data-name="SOP Template" data-price="12">Copy order details</button> <button type="button" class="copy-email">Copy email address</button><span class="copy-confirm" role="status" aria-live="polite"></span></p>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">🕵️</div>
@@ -238,6 +264,7 @@
           <p>Competitor profiles, feature matrix, SWOT, pricing analysis, market gaps, monitoring plan.</p>
           <div class="meta"><span class="price">€15</span><span class="tag">Document</span></div>
           <a class="cta-buy" href="mailto:medinaskatter@gmail.com?subject=Order%3A%20Competitor%20Analysis%20Template%20%28%E2%82%AC15%29&body=Hi%2C%20I%20would%20like%20to%20order%20the%20%22Competitor%20Analysis%20Template%22%20template%20%28%E2%82%AC15%29.%0A%0APlease%20reply%20with%20payment%20instructions%20%28USDC%20%2F%20PayPal%20%2F%20bank%20transfer%29%20and%20the%20download%20link.%0A%0AName%3A%0APreferred%20payment%20method%3A%0A">Order — €15</a>
+          <p class="order-fallback"><span class="order-summary">Competitor Analysis Template — €15 — Qty 1 — pay medinaskatter@gmail.com</span><br><button type="button" class="copy-order" data-name="Competitor Analysis Template" data-price="15">Copy order details</button> <button type="button" class="copy-email">Copy email address</button><span class="copy-confirm" role="status" aria-live="polite"></span></p>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">🧩</div>
@@ -245,6 +272,7 @@
           <p>All 9 building blocks with examples, value proposition canvas, and cost analysis.</p>
           <div class="meta"><span class="price">€12</span><span class="tag">Document</span></div>
           <a class="cta-buy" href="mailto:medinaskatter@gmail.com?subject=Order%3A%20Business%20Model%20Canvas%20%28%E2%82%AC12%29&body=Hi%2C%20I%20would%20like%20to%20order%20the%20%22Business%20Model%20Canvas%22%20template%20%28%E2%82%AC12%29.%0A%0APlease%20reply%20with%20payment%20instructions%20%28USDC%20%2F%20PayPal%20%2F%20bank%20transfer%29%20and%20the%20download%20link.%0A%0AName%3A%0APreferred%20payment%20method%3A%0A">Order — €12</a>
+          <p class="order-fallback"><span class="order-summary">Business Model Canvas — €12 — Qty 1 — pay medinaskatter@gmail.com</span><br><button type="button" class="copy-order" data-name="Business Model Canvas" data-price="12">Copy order details</button> <button type="button" class="copy-email">Copy email address</button><span class="copy-confirm" role="status" aria-live="polite"></span></p>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">⚖️</div>
@@ -252,6 +280,7 @@
           <p>4 quadrants with checklists, evidence, SOAR framework, and action plan.</p>
           <div class="meta"><span class="price">€9</span><span class="tag">Document</span></div>
           <a class="cta-buy" href="mailto:medinaskatter@gmail.com?subject=Order%3A%20SWOT%20Analysis%20Template%20%28%E2%82%AC9%29&body=Hi%2C%20I%20would%20like%20to%20order%20the%20%22SWOT%20Analysis%20Template%22%20template%20%28%E2%82%AC9%29.%0A%0APlease%20reply%20with%20payment%20instructions%20%28USDC%20%2F%20PayPal%20%2F%20bank%20transfer%29%20and%20the%20download%20link.%0A%0AName%3A%0APreferred%20payment%20method%3A%0A">Order — €9</a>
+          <p class="order-fallback"><span class="order-summary">SWOT Analysis Template — €9 — Qty 1 — pay medinaskatter@gmail.com</span><br><button type="button" class="copy-order" data-name="SWOT Analysis Template" data-price="9">Copy order details</button> <button type="button" class="copy-email">Copy email address</button><span class="copy-confirm" role="status" aria-live="polite"></span></p>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">🔄</div>
@@ -259,6 +288,7 @@
           <p>5-stage funnel with metrics, optimization framework, and weekly review.</p>
           <div class="meta"><span class="price">€15</span><span class="tag">Document</span></div>
           <a class="cta-buy" href="mailto:medinaskatter@gmail.com?subject=Order%3A%20Sales%20Funnel%20Template%20%28%E2%82%AC15%29&body=Hi%2C%20I%20would%20like%20to%20order%20the%20%22Sales%20Funnel%20Template%22%20template%20%28%E2%82%AC15%29.%0A%0APlease%20reply%20with%20payment%20instructions%20%28USDC%20%2F%20PayPal%20%2F%20bank%20transfer%29%20and%20the%20download%20link.%0A%0AName%3A%0APreferred%20payment%20method%3A%0A">Order — €15</a>
+          <p class="order-fallback"><span class="order-summary">Sales Funnel Template — €15 — Qty 1 — pay medinaskatter@gmail.com</span><br><button type="button" class="copy-order" data-name="Sales Funnel Template" data-price="15">Copy order details</button> <button type="button" class="copy-email">Copy email address</button><span class="copy-confirm" role="status" aria-live="polite"></span></p>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">📊</div>
@@ -266,6 +296,7 @@
           <p>KPI selection framework, 4 categories, monthly dashboard, review processes.</p>
           <div class="meta"><span class="price">€15</span><span class="tag">Document</span></div>
           <a class="cta-buy" href="mailto:medinaskatter@gmail.com?subject=Order%3A%20KPI%20Dashboard%20Template%20%28%E2%82%AC15%29&body=Hi%2C%20I%20would%20like%20to%20order%20the%20%22KPI%20Dashboard%20Template%22%20template%20%28%E2%82%AC15%29.%0A%0APlease%20reply%20with%20payment%20instructions%20%28USDC%20%2F%20PayPal%20%2F%20bank%20transfer%29%20and%20the%20download%20link.%0A%0AName%3A%0APreferred%20payment%20method%3A%0A">Order — €15</a>
+          <p class="order-fallback"><span class="order-summary">KPI Dashboard Template — €15 — Qty 1 — pay medinaskatter@gmail.com</span><br><button type="button" class="copy-order" data-name="KPI Dashboard Template" data-price="15">Copy order details</button> <button type="button" class="copy-email">Copy email address</button><span class="copy-confirm" role="status" aria-live="polite"></span></p>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">📣</div>
@@ -273,6 +304,7 @@
           <p>Market analysis, channel strategy, 90-day launch plan, KPI tracking, risk assessment.</p>
           <div class="meta"><span class="price">€15</span><span class="tag">Document</span></div>
           <a class="cta-buy" href="mailto:medinaskatter@gmail.com?subject=Order%3A%20Marketing%20Plan%20Template%20%28%E2%82%AC15%29&body=Hi%2C%20I%20would%20like%20to%20order%20the%20%22Marketing%20Plan%20Template%22%20template%20%28%E2%82%AC15%29.%0A%0APlease%20reply%20with%20payment%20instructions%20%28USDC%20%2F%20PayPal%20%2F%20bank%20transfer%29%20and%20the%20download%20link.%0A%0AName%3A%0APreferred%20payment%20method%3A%0A">Order — €15</a>
+          <p class="order-fallback"><span class="order-summary">Marketing Plan Template — €15 — Qty 1 — pay medinaskatter@gmail.com</span><br><button type="button" class="copy-order" data-name="Marketing Plan Template" data-price="15">Copy order details</button> <button type="button" class="copy-email">Copy email address</button><span class="copy-confirm" role="status" aria-live="polite"></span></p>
         </article>
 
       </div>
@@ -317,6 +349,7 @@
           <li>Instant download after payment</li>
         </ul>
         <a class="cta" href="mailto:medinaskatter@gmail.com?subject=Order%3A%20Complete%20Template%20Bundle%20%E2%80%94%20all%2025%20templates%20%28%E2%82%AC99%29&body=Hi%2C%20I%20would%20like%20to%20order%20the%20Complete%20Template%20Bundle%20%28all%2025%20templates%2C%20%E2%82%AC99%29.%0A%0APlease%20reply%20with%20payment%20instructions%20%28USDC%20%2F%20PayPal%20%2F%20bank%20transfer%29%20and%20the%20download%20link.%0A%0AName%3A%0APreferred%20payment%20method%3A%0A">Order the bundle — €99</a>
+          <p class="order-fallback"><span class="order-summary">Complete Template Bundle — €99 — Qty 1 — pay medinaskatter@gmail.com</span><br><button type="button" class="copy-order" data-name="Complete Template Bundle" data-price="99">Copy order details</button> <button type="button" class="copy-email">Copy email address</button><span class="copy-confirm" role="status" aria-live="polite"></span></p>
         <p class="pay">Payment accepted in USDC or via standard payment methods.</p>
       </div>
     </div>
@@ -334,6 +367,11 @@
         </form>
         <p id="leadStatus" style="color:var(--green);font-size:0.9rem;margin-top:10px;min-height:1.2em;"></p>
         <a id="leadFallback" href="mailto:medinaskatter@gmail.com?subject=Free%20Starter%20Pack%20Request" style="display:none;color:var(--accent);font-size:0.9rem;">If your email app did not open, click here to request the pack</a>
+        <p id="leadAddressWrap" class="order-fallback" style="display:none;margin-top:12px;">
+          <span class="order-summary">Your address: <span id="leadAddress"></span></span><br>
+          <button type="button" class="copy-lead">Copy my email address</button>
+          <span class="copy-confirm" role="status" aria-live="polite"></span>
+        </p>
         <p style="color:var(--muted);font-size:0.8rem;margin-top:12px;">No spam. Unsubscribe anytime. Your email is never shared.</p>
       </div>
     </div>
@@ -414,20 +452,70 @@ function buildLeadMailto(email){
   return 'mailto:medinaskatter@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
 }
 window.buildLeadMailto = buildLeadMailto;
+function orderText(name, price){
+  return 'Order: ' + name + '\nPrice: \u20ac' + price + '\nQuantity: 1\nPayment email: medinaskatter@gmail.com\n\nPlease send payment instructions (USDC / PayPal / bank transfer) and the download link.';
+}
+window.__orderText = orderText;
+function legacyCopy(text){
+  try{
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed';
+    ta.style.top = '-1000px';
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = document.execCommand('copy');
+    document.body.removeChild(ta);
+    return ok ? Promise.resolve() : Promise.reject(new Error('execCommand failed'));
+  } catch(err) { return Promise.reject(err); }
+}
+function copyText(text){
+  window.__lastCopied = text;
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    return navigator.clipboard.writeText(text).catch(function(){ return legacyCopy(text); });
+  }
+  return legacyCopy(text);
+}
+window.__copyText = copyText;
+function flash(el, msg){
+  if(!el) return;
+  el.textContent = msg || 'Copied \u2713';
+  clearTimeout(el.__t);
+  el.__t = setTimeout(function(){ el.textContent = ''; }, 2500);
+}
 document.addEventListener('DOMContentLoaded', function(){
   var form = document.getElementById('leadForm');
-  if(!form) return;
-  form.addEventListener('submit', function(e){
-    var input = form.querySelector('input[name="email"]');
-    var email = input ? input.value.trim() : '';
-    if(!email) return;
-    e.preventDefault();
-    var url = buildLeadMailto(email);
-    var fb = document.getElementById('leadFallback');
-    if(fb){ fb.href = url; fb.style.display = 'inline-block'; }
-    var status = document.getElementById('leadStatus');
-    if(status){ status.textContent = 'Opening your email app to send the request\u2026'; }
-    window.location.href = url;
+  if(form){
+    form.addEventListener('submit', function(e){
+      var input = form.querySelector('input[name="email"]');
+      var email = input ? input.value.trim() : '';
+      if(!email) return;
+      e.preventDefault();
+      var addr = document.getElementById('leadAddress');
+      if(addr) addr.textContent = email;
+      var wrap = document.getElementById('leadAddressWrap');
+      if(wrap) wrap.style.display = 'block';
+      var url = buildLeadMailto(email);
+      var fb = document.getElementById('leadFallback');
+      if(fb){ fb.href = url; fb.style.display = 'inline-block'; }
+      var status = document.getElementById('leadStatus');
+      if(status){ status.textContent = 'Opening your email app\u2026 if nothing opens, copy your address below.'; }
+      window.location.href = url;
+    });
+  }
+  document.addEventListener('click', function(e){
+    var btn = e.target && e.target.closest ? e.target.closest('button') : null;
+    if(!btn) return;
+    var conf = btn.parentNode ? btn.parentNode.querySelector('.copy-confirm') : null;
+    if(btn.classList.contains('copy-order')){
+      copyText(orderText(btn.getAttribute('data-name'), btn.getAttribute('data-price'))).then(function(){ flash(conf); }, function(){ flash(conf, 'Press Ctrl+C to copy'); });
+    } else if(btn.classList.contains('copy-email')){
+      copyText('medinaskatter@gmail.com').then(function(){ flash(conf); }, function(){ flash(conf, 'Press Ctrl+C'); });
+    } else if(btn.classList.contains('copy-lead')){
+      var a = document.getElementById('leadAddress');
+      copyText(a && a.textContent ? a.textContent : 'medinaskatter@gmail.com').then(function(){ flash(conf); }, function(){ flash(conf, 'Press Ctrl+C'); });
+    }
   });
 });
 </script>
