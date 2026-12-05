@@ -48,6 +48,10 @@ Both landing pages include a ready-to-paste promotion kit (short social post, DM
 
 They also offer a done-for-you **Branded Template Setup — €79** for up to 5 templates (business name, logo, colors and contact details applied, one revision round). It is ordered by prefilled email and delivered manually by email within 3 business days after payment — no payment processor or automatic delivery.
 
+A second service, **Per-Template Customization — €29**, applies the same branding to one template of the buyer's choice, ordered by prefilled email and delivered manually by email after payment.
+
+Both pages also include a buyer FAQ covering what is delivered and in what format, how payment and delivery work, license and usage rights, support and revision expectations, and the bundle saving. The same questions and answers are published as FAQPage structured data.
+
 ## Payment
 
 - USDC (public receiving address): `0x96905a6d83e753ef89321f0529b59e5971e28287`

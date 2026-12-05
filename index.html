@@ -447,6 +447,51 @@
         "availability": "https://schema.org/InStock",
         "url": "https://jordankulman.github.io/digital-templates-store/"
       }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What exactly do I get, and in what format?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each template is a ready-to-use document or spreadsheet that you edit yourself. Spreadsheet templates come as CSV files that open in Excel, Google Sheets, LibreOffice or Numbers. Document templates come as Markdown files that open in any text editor, Notion or Obsidian, and can be converted to PDF or Word. Every template includes usage instructions, and the €99 bundle includes all 25 templates."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do payment and delivery work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You order by email. After your order, the owner replies with payment instructions for USDC, PayPal or bank transfer. Once payment is confirmed, the template files and download details are sent to the email address you used. Nothing on this site charges you automatically."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use the templates for client and commercial work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The license covers personal use, commercial use, modification, internal team sharing and client deliverables. You may not resell or redistribute the template files themselves, publicly share the original files, or claim authorship of the templates."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What support and revisions are included?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Email support is included for questions about opening or using the templates. A standard template purchase includes the files and their usage instructions; revisions are not included with a single template purchase. The paid services — the €79 branded setup and the €29 per-template customization — each include one revision round."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does the €99 bundle save 55% versus buying singles?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The 25 templates are listed individually at €7 to €15 each. The complete bundle is €99, which the store offers as a 55% saving versus buying the singles, and at the current listed prices buying all 25 separately costs more than the bundle."
+          }
+        }
+      ]
     }
   ]
 }
@@ -527,6 +572,12 @@
   .service ul { list-style:none; margin:16px 0; }
   .service li { padding:4px 0; color:var(--muted); }
   .service li::before { content:"\2713 "; color:var(--green); font-weight:700; }
+
+
+  .faq-list { display:grid; gap:12px; max-width:820px; }
+  .faq-item { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:16px 20px; }
+  .faq-item h3 { font-size:1rem; margin-bottom:6px; color:var(--text); }
+  .faq-item p { color:var(--muted); font-size:0.92rem; }
 
 </style>
 </head>
@@ -858,6 +909,26 @@ Every order is delivered by email, and I can brand and configure the templates f
     </div>
   </section>
 
+  <section id="customization-service">
+    <div class="container">
+      <div class="service">
+        <h2>Per-template customization</h2>
+        <p style="color:var(--muted)">Want one template set up for your business without doing the formatting yourself?</p>
+        <div class="service-price">€29</div>
+        <p style="color:var(--muted)">One template of your choice, customized and delivered by email after payment.</p>
+        <ul>
+          <li>Your business name, logo, brand colors and contact details applied</li>
+          <li>Choose any one of the 25 templates</li>
+          <li>Editable file delivered by email</li>
+          <li>One revision round included</li>
+        </ul>
+        <a class="cta" href="mailto:medinaskatter@gmail.com?subject=Order%3A%20Per-Template%20Customization%20%28%E2%82%AC29%29&body=Hi%2C%20I%20would%20like%20to%20order%20the%20Per-Template%20Customization%20%28%E2%82%AC29%2C%20one%20template%29.%0A%0ABusiness%20%2F%20your%20name%3A%0ATemplate%20I%20want%20customized%3A%0ALogo%20file%20%28attach%20or%20link%29%3A%0ABrand%20colors%20%28hex%29%3A%0AContact%20details%20to%20include%3A%0APreferred%20payment%20method%20%28USDC%20%2F%20PayPal%20%2F%20bank%20transfer%29%3A%0A%0APlease%20reply%20with%20payment%20instructions%20and%20next%20steps.">Order customization — €29</a>
+        <p class="order-fallback"><span class="order-summary">Per-Template Customization (1 template) — €29 — Qty 1 — pay medinaskatter@gmail.com</span><br><button type="button" class="copy-service" data-name="Per-Template Customization (1 template)" data-price="29">Copy order details</button> <button type="button" class="copy-service-email">Copy email address</button><span class="copy-confirm" role="status" aria-live="polite"></span></p>
+        <p class="pay">Payment by USDC, PayPal or bank transfer. This is manual work delivered by email after payment confirmation.</p>
+      </div>
+    </div>
+  </section>
+
   <!-- EMAIL CAPTURE -->
   <section>
     <div class="container">
@@ -876,6 +947,35 @@ Every order is delivered by email, and I can brand and configure the templates f
           <span class="copy-confirm" role="status" aria-live="polite"></span>
         </p>
         <p style="color:var(--muted);font-size:0.8rem;margin-top:12px;">No spam. Unsubscribe anytime. Your email is never shared.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="buyer-faq">
+    <div class="container">
+      <h2>Buyer FAQ</h2>
+      <p class="section-sub">Straight answers before you pay by email.</p>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>What exactly do I get, and in what format?</h3>
+          <p>Each template is a ready-to-use document or spreadsheet that you edit yourself. Spreadsheet templates come as CSV files that open in Excel, Google Sheets, LibreOffice or Numbers. Document templates come as Markdown files that open in any text editor, Notion or Obsidian, and can be converted to PDF or Word. Every template includes usage instructions, and the €99 bundle includes all 25 templates.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How do payment and delivery work?</h3>
+          <p>You order by email. After your order, the owner replies with payment instructions for USDC, PayPal or bank transfer. Once payment is confirmed, the template files and download details are sent to the email address you used. Nothing on this site charges you automatically.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Can I use the templates for client and commercial work?</h3>
+          <p>Yes. The license covers personal use, commercial use, modification, internal team sharing and client deliverables. You may not resell or redistribute the template files themselves, publicly share the original files, or claim authorship of the templates.</p>
+        </div>
+        <div class="faq-item">
+          <h3>What support and revisions are included?</h3>
+          <p>Email support is included for questions about opening or using the templates. A standard template purchase includes the files and their usage instructions; revisions are not included with a single template purchase. The paid services — the €79 branded setup and the €29 per-template customization — each include one revision round.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Why does the €99 bundle save 55% versus buying singles?</h3>
+          <p>The 25 templates are listed individually at €7 to €15 each. The complete bundle is €99, which the store offers as a 55% saving versus buying the singles, and at the current listed prices buying all 25 separately costs more than the bundle.</p>
+        </div>
       </div>
     </div>
   </section>
