@@ -40,6 +40,14 @@ See `index.html` (root) and `website/index.html` — a responsive showcase page 
 
 Every product card's **Order** button opens a prefilled email order (product name + price). The bundle button opens a prefilled €99 bundle order. The free starter-pack form opens a prefilled email request with the visitor's address, and shows a manual fallback link if no mail app opens.
 
+Each card, the bundle, and the setup service also show an on-page order summary with one-click **Copy order details** and **Copy email address** buttons plus a visible confirmation, so an order still works with no mail client.
+
+### Promotion kit & branded setup service
+
+Both landing pages include a ready-to-paste promotion kit (short social post, DM/outreach message, client-facing pitch). Each block names the store, the 25 templates, the €99 bundle and the 55% saving, and contains the live store URL.
+
+They also offer a done-for-you **Branded Template Setup — €79** for up to 5 templates (business name, logo, colors and contact details applied, one revision round). It is ordered by prefilled email and delivered manually by email within 3 business days after payment — no payment processor or automatic delivery.
+
 ## Payment
 
 - USDC (public receiving address): `0x96905a6d83e753ef89321f0529b59e5971e28287`
