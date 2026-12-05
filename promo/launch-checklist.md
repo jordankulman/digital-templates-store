@@ -7,7 +7,7 @@ Order matters: fix the shop first, then send traffic to it. Total time about 90 
 - [ ] Open https://jordankulman.github.io/digital-templates-store/ on your phone and desktop. Check the bundle, free template and offers pages load.
 - [ ] Open the free-sample page and submit your own email once. Confirm the entry appears (ask the agent for the lead list or use `leads-worker/README.md`).
 - [ ] Open each Gumroad product from the store and confirm the buy button says “I want this!”.
-- [ ] Decide the pending pricing question (the bundle section still says 55% / €247). Do not promote a number you have not confirmed.
+- [x] Pricing confirmed by the owner: €99 bundle vs €299 bought separately = 67% saving. Store, FAQ and promo copy now match.
 
 ## Hour 1 — highest-return, lowest-effort (30 minutes)
 
@@ -52,4 +52,4 @@ Use the tailored copy in `promo/venues.md`. Space directory submissions over 2�
 - Do not post the same text in ten subreddits or Discords on the same day.
 - Do not claim reviews, customer numbers or revenue that do not exist.
 - Do not DM people who did not ask for a template recommendation.
-- Do not promote the 55%/€247 line until the owner confirms it.
+- Do not change or discount the €99 bundle / €299 separate total / 67% figures without the owner.

@@ -2,7 +2,7 @@
 
 **Total products:** 25 templates
 **Price range:** €7–€15 individual
-**Complete bundle:** €99 (all 25 templates, save 55%)
+**Complete bundle:** €99 (all 25 templates, save 67%)
 **Last updated:** December 5, 2026
 
 ---
@@ -172,7 +172,7 @@ Track up to 10 habits daily with weekly summaries and monthly completion scores.
 
 ### Complete Bundle — €99
 All 25 templates
-**Savings:** 55% vs individual (€247 total)
+**Savings:** 67% vs individual (€299 total)
 
 ---
 

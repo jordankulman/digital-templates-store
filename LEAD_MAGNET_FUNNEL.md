@@ -26,7 +26,7 @@ Visitor → Free Starter Pack (email capture) → Email Sequence (5 emails) → 
 See sequence below.
 
 ### Stage 4: Conversion
-- Complete Bundle offer (€99, save 55%)
+- Complete Bundle offer (€99, save 67%)
 - Individual template upsells
 - White-label license upsell
 - Custom template service upsell
@@ -60,7 +60,7 @@ Over the next few days, I'll share tips on how to use each one effectively.
 Best,
 [Your Name]
 
-P.S. If you want all 25 templates at once, the Complete Bundle is €99 (save 55%): [link]
+P.S. If you want all 25 templates at once, the Complete Bundle is €99 (save 67%): [link]
 
 ---
 
@@ -121,12 +121,12 @@ Your free Proposal Template has all 5 sections pre-structured. Just fill in your
 
 **Pro tip:** Always include a "next steps" section telling the client exactly what to do next (e.g., "Reply to this email to confirm and I'll send the contract").
 
-Want the Client Onboarding Checklist + Meeting Notes Template too? Get the Complete Bundle (€99, save 55%): [link]
+Want the Client Onboarding Checklist + Meeting Notes Template too? Get the Complete Bundle (€99, save 67%): [link]
 
 ---
 
 ### Email 5: Bundle Offer (Day 8)
-**Subject:** All 25 templates for €99 (save 55%) — limited time
+**Subject:** All 25 templates for €99 (save 67%) — limited time
 
 Hi [Name],
 
@@ -145,7 +145,7 @@ If those were helpful, the Complete Bundle has 11 more templates covering:
 - Goal-Setting Worksheet
 - Social Media Audit Checklist (40 points)
 
-**Complete Bundle: €99** (vs €247 if bought individually — save 55%)
+**Complete Bundle: €99** (vs €299 if bought individually — save 67%)
 
 Plus: Lifetime updates included. Instant download. No subscriptions.
 

@@ -194,11 +194,11 @@ Get clarity in one page. This one-page business plan template forces you to defi
 
 **SEO-optimized title (Gumroad):** Complete Digital Template Bundle — 25 Professional Templates (Invoice, Budget, Calendar, SEO, Resume, Proposal, Business Plan, Habit Tracker, Email Pack, Onboarding, Meeting Notes, PM Tracker, Goal Setting, Social Media Audit, Freelance Contract, Customer Persona, Pricing Strategy, Cold Email Pack, SOP, Competitor Analysis, Business Model Canvas, SWOT, Sales Funnel, KPI Dashboard, Marketing Plan)
 
-**Suggested price:** €99 (or $99.99 USD) — vs €247 if purchased individually (save ~55%)
+**Suggested price:** €99 (or $99.99 USD) — vs €299 if purchased individually (save ~67%)
 **Best-fit platform:** Gumroad or Payhip — bundle is a higher-ticket item best sold via direct sales with email capture. Payhip recommended for EU VAT compliance.
 
 **Description:**
-Get all 25 professional digital templates in one package and save 55%. Includes: Invoice Template, Monthly Budget Tracker, Social Media Content Calendar, SEO Audit Checklist, Resume/CV Template, Freelance Proposal Template, One-Page Business Plan, Habit Tracker (30-Day), Email Templates Pack (15 emails), Client Onboarding Checklist, Meeting Notes Template, Project Management Tracker, Goal-Setting Worksheet, Social Media Audit Checklist, Freelance Contract Template, Customer Persona Template, Pricing Strategy Template, Cold Email Outreach Pack, SOP Template, Competitor Analysis Template, Business Model Canvas, SWOT Analysis Template, Sales Funnel Template, KPI Dashboard Template, and Marketing Plan Template. Each template is fully editable, includes sample data and usage instructions, and works in Excel, Google Sheets, Word, or any text editor. Lifetime updates included.
+Get all 25 professional digital templates in one package and save 67%. Includes: Invoice Template, Monthly Budget Tracker, Social Media Content Calendar, SEO Audit Checklist, Resume/CV Template, Freelance Proposal Template, One-Page Business Plan, Habit Tracker (30-Day), Email Templates Pack (15 emails), Client Onboarding Checklist, Meeting Notes Template, Project Management Tracker, Goal-Setting Worksheet, Social Media Audit Checklist, Freelance Contract Template, Customer Persona Template, Pricing Strategy Template, Cold Email Outreach Pack, SOP Template, Competitor Analysis Template, Business Model Canvas, SWOT Analysis Template, Sales Funnel Template, KPI Dashboard Template, and Marketing Plan Template. Each template is fully editable, includes sample data and usage instructions, and works in Excel, Google Sheets, Word, or any text editor. Lifetime updates included.
 
 **What's included:**
 - All 25 templates (CSV + Markdown files)

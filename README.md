@@ -32,7 +32,7 @@ Professional, ready-to-use digital templates for freelancers and small businesse
 | 24 | KPI Dashboard Template | Markdown | 15 |
 | 25 | Marketing Plan Template | Markdown | 15 |
 
-**Complete bundle (all 25): €99** (vs €247 if purchased separately, save 55%)
+**Complete bundle (all 25): €99** (vs €299 if purchased separately, save 67%)
 
 ## Landing Page
 
@@ -44,7 +44,7 @@ Each card, the bundle, and the setup service also show an on-page order summary 
 
 ### Promotion kit & branded setup service
 
-Both landing pages include a ready-to-paste promotion kit (short social post, DM/outreach message, client-facing pitch). Each block names the store, the 25 templates, the €99 bundle and the 55% saving, and contains the live store URL.
+Both landing pages include a ready-to-paste promotion kit (short social post, DM/outreach message, client-facing pitch). Each block names the store, the 25 templates, the €99 bundle and the 67% saving, and contains the live store URL.
 
 They also offer a done-for-you **Branded Template Setup — €79** for up to 5 templates (business name, logo, colors and contact details applied, one revision round). It is ordered by prefilled email and delivered manually by email within 3 business days after payment — no payment processor or automatic delivery.
 

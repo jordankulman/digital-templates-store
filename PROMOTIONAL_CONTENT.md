@@ -33,7 +33,7 @@ Here's what's included:
 
 All are CSV/Markdown so they work in Excel, Google Sheets, Word, or any text editor. No subscriptions, no lock-in.
 
-Individual templates: €7–€15. Complete bundle: €99 (save 55%).
+Individual templates: €7–€15. Complete bundle: €99 (save 67%).
 
 I'd love feedback from fellow freelancers — what templates do you wish existed? What's missing from the current set?
 
@@ -53,7 +53,7 @@ All editable in Excel/Google Sheets/Word. No subscriptions.
 
 **Free starter pack:** I'm giving away Invoice + Budget Tracker + Proposal templates free. Just email me and I'll send them.
 
-Full set: €99 for all 25 (vs €247 individually). Individual templates from €7.
+Full set: €99 for all 25 (vs €299 individually). Individual templates from €7.
 
 What productivity templates do you use that I should add next?
 
@@ -98,7 +98,7 @@ I created 25 templates that cover the full business operations cycle:
 
 Each is a simple, editable file — no software to learn, no subscriptions. Works in Excel, Google Sheets, Word, or any text editor.
 
-Full set: €99 (save 55% vs buying individually). Individual: €7–€15.
+Full set: €99 (save 67% vs buying individually). Individual: €7–€15.
 
 Happy to answer questions about how I use them in my workflow.
 
@@ -165,7 +165,7 @@ Here's what's inside 🧵
 **Tweet 6:**
 Pricing:
 - Individual: €7–€15
-- Complete bundle (all 25): €99 (save 55%)
+- Complete bundle (all 25): €99 (save 67%)
 - Starter bundle (3 templates): €19
 
 Pay with USDC or PayPal/bank transfer.
@@ -201,7 +201,7 @@ Personal: Resume/CV Template, Habit Tracker
 
 Each template is a simple, editable file — no software to learn, no subscriptions. Works in Excel, Google Sheets, Word, or any text editor.
 
-I'm sharing them because I know other freelancers face the same problem. The complete set is €99 (save 55% vs buying individually). Individual templates from €7.
+I'm sharing them because I know other freelancers face the same problem. The complete set is €99 (save 67% vs buying individually). Individual templates from €7.
 
 If you're a freelancer or small business owner drowning in admin, these might help.
 
@@ -238,8 +238,8 @@ What's the one document you wish you had a template for?
 **Board:** SEO & Digital Marketing
 
 ### Pin 5: Complete Bundle
-**Title:** Complete Freelancer Template Bundle — 25 Professional Templates (Save 55%)
-**Description:** All 25 professional templates in one bundle: invoices, budgets, content calendars, SEO checklists, proposals, business plans, email templates, and more. Works in Excel, Google Sheets, Word. Instant download. €99 (save 55%)
+**Title:** Complete Freelancer Template Bundle — 25 Professional Templates (Save 67%)
+**Description:** All 25 professional templates in one bundle: invoices, budgets, content calendars, SEO checklists, proposals, business plans, email templates, and more. Works in Excel, Google Sheets, Word. Instant download. €99 (save 67%)
 **Link:** https://jordankulman.github.io/digital-templates-store/#payment
 **Board:** Freelance Business Templates
 
@@ -258,7 +258,7 @@ Professional, ready-to-use digital templates for freelancers and small businesse
 
 All templates are CSV/Markdown — work in Excel, Google Sheets, Word, or any text editor. No subscriptions, no lock-in, no special software needed.
 
-Individual: €7–€15. Complete bundle: €99 (save 55%).
+Individual: €7–€15. Complete bundle: €99 (save 67%).
 
 ### First Comment (Maker)
 Hey Product Hunt! 👋
