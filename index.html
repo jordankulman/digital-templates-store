@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Digital Templates & Tools for Freelancers and Small Businesses</title>
-<meta name="description" content="Professional, ready-to-use digital templates: invoices, budget trackers, content calendars, SEO checklists, resumes, proposals, business plans, and more. Instant download. Edit in Excel, Google Sheets, or any text editor.">
+<meta name="description" content="Professional, ready-to-use digital templates: invoices, budget trackers, content calendars, SEO checklists, resumes, proposals, business plans, and more. Instant download. Pay with USDC or card.">
 <meta name="keywords" content="digital templates, invoice template, budget tracker, content calendar, SEO checklist, resume template, freelance proposal, business plan, habit tracker, email templates, project management tracker, goal setting worksheet, social media audit">
 <meta name="author" content="Digital Templates Store">
 <meta name="robots" content="index, follow">
@@ -27,7 +27,7 @@
 <meta name="twitter:image:alt" content="Digital Templates Store — professional templates for freelancers and small businesses">
 
 <style>
-  :root { --bg:#0f172a; --card:#1e293b; --accent:#38bdf8; --text:#e2e8f0; --muted:#94a3b8; --border:#334155; }
+  :root { --bg:#0f172a; --card:#1e293b; --accent:#38bdf8; --text:#e2e8f0; --muted:#94a3b8; --border:#334155; --green:#22c55e; }
   * { box-sizing:border-box; margin:0; padding:0; }
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
   .skip-link { position:absolute; top:-40px; left:0; background:var(--accent); color:#0f172a; padding:8px 16px; z-index:100; }
@@ -39,6 +39,8 @@
   header p { color:var(--muted); font-size:1.15rem; max-width:640px; margin:16px auto 0; }
   .cta { display:inline-block; margin-top:28px; padding:14px 32px; background:var(--accent); color:#0f172a; font-weight:600; border-radius:8px; text-decoration:none; }
   .cta:hover { opacity:0.9; }
+  .cta-buy { display:inline-block; margin-top:12px; padding:10px 20px; background:var(--green); color:#0f172a; font-weight:600; border-radius:8px; text-decoration:none; font-size:0.9rem; }
+  .cta-buy:hover { opacity:0.9; }
   section { padding:48px 0; }
   h2 { font-size:1.8rem; margin-bottom:8px; }
   .section-sub { color:var(--muted); margin-bottom:32px; }
@@ -48,7 +50,7 @@
   .card .icon { font-size:2rem; margin-bottom:12px; }
   .card h3 { font-size:1.15rem; margin-bottom:8px; }
   .card p { color:var(--muted); font-size:0.95rem; margin-bottom:16px; }
-  .card .meta { display:flex; justify-content:space-between; align-items:center; font-size:0.85rem; }
+  .card .meta { display:flex; justify-content:space-between; align-items:center; font-size:0.85rem; margin-bottom:12px; }
   .card .price { color:var(--accent); font-weight:600; }
   .card .tag { background:#0f172a; padding:3px 10px; border-radius:999px; color:var(--muted); }
   .bundle { background:linear-gradient(135deg,#1e293b,#0f172a); border:2px solid var(--accent); border-radius:16px; padding:40px; text-align:center; margin:40px 0; }
@@ -66,7 +68,17 @@
   .legal a:hover { color:var(--accent); }
   footer { border-top:1px solid var(--border); padding:32px 0; text-align:center; color:var(--muted); font-size:0.85rem; }
   .pay { color:var(--muted); font-size:0.85rem; margin-top:16px; }
-  @media(max-width:600px){ header h1{font-size:1.9rem;} }
+  .payment-box { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:24px; margin-top:20px; text-align:left; max-width:600px; margin-left:auto; margin-right:auto; }
+  .payment-box h3 { color:var(--accent); margin-bottom:12px; }
+  .payment-box code { background:#0f172a; padding:8px 12px; border-radius:6px; display:block; word-break:break-all; font-size:0.85rem; color:var(--green); margin:8px 0; }
+  .payment-box ol { padding-left:20px; color:var(--muted); }
+  .payment-box ol li { margin-bottom:8px; }
+  .email-capture { background:linear-gradient(135deg,#1e293b,#0f172a); border:2px solid var(--green); border-radius:16px; padding:40px; text-align:center; margin:40px 0; }
+  .email-capture h2 { color:var(--green); }
+  .email-capture input { padding:12px 16px; border-radius:8px; border:1px solid var(--border); background:var(--bg); color:var(--text); width:100%; max-width:320px; margin:8px; font-size:1rem; }
+  .email-capture button { padding:12px 24px; background:var(--green); color:#0f172a; font-weight:600; border:none; border-radius:8px; cursor:pointer; font-size:1rem; }
+  .email-capture button:hover { opacity:0.9; }
+  @media(max-width:600px){ header h1{font-size:1.9rem;} .email-capture input{max-width:100%;} }
 </style>
 </head>
 <body>
@@ -84,91 +96,105 @@
   <section>
     <div class="container">
       <h2>Templates</h2>
-      <p class="section-sub">Each template is professionally structured, fully editable, and includes usage instructions.</p>
+      <p class="section-sub">Each template is professionally structured, fully editable, and includes usage instructions. Click "Buy" to purchase instantly.</p>
       <div class="grid">
         <article class="card">
           <div class="icon" aria-hidden="true">🧾</div>
           <h3>Invoice Template</h3>
           <p>Professional invoice with line items, tax, discount, and payment status tracking. CSV/Excel ready.</p>
           <div class="meta"><span class="price">€9</span><span class="tag">Spreadsheet</span></div>
+          <a class="cta-buy" href="#payment">Buy — €9</a>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">💰</div>
           <h3>Monthly Budget Tracker</h3>
           <p>Track income and expenses by category across 12 months with variance analysis.</p>
           <div class="meta"><span class="price">€12</span><span class="tag">Spreadsheet</span></div>
+          <a class="cta-buy" href="#payment">Buy — €12</a>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">📅</div>
           <h3>Social Media Content Calendar</h3>
           <p>Plan, draft, and schedule posts across platforms with status tracking.</p>
           <div class="meta"><span class="price">€9</span><span class="tag">Spreadsheet</span></div>
+          <a class="cta-buy" href="#payment">Buy — €9</a>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">🔍</div>
           <h3>SEO Audit Checklist</h3>
           <p>Comprehensive 60+ item SEO checklist: technical, on-page, keywords, off-page, local.</p>
           <div class="meta"><span class="price">€15</span><span class="tag">Checklist</span></div>
+          <a class="cta-buy" href="#payment">Buy — €15</a>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">📄</div>
           <h3>Resume / CV Template</h3>
           <p>ATS-friendly resume with professional summary, skills, experience, and education sections.</p>
           <div class="meta"><span class="price">€7</span><span class="tag">Document</span></div>
+          <a class="cta-buy" href="#payment">Buy — €7</a>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">🤝</div>
           <h3>Freelance Proposal Template</h3>
           <p>Win more clients with a structured proposal: scope, timeline, pricing, terms.</p>
           <div class="meta"><span class="price">€12</span><span class="tag">Document</span></div>
+          <a class="cta-buy" href="#payment">Buy — €12</a>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">📊</div>
           <h3>One-Page Business Plan</h3>
           <p>Clarity in one page: problem, solution, market, revenue, metrics, risks, milestones.</p>
           <div class="meta"><span class="price">€15</span><span class="tag">Document</span></div>
+          <a class="cta-buy" href="#payment">Buy — €15</a>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">✅</div>
           <h3>Habit Tracker (30-Day)</h3>
           <p>Track up to 10 habits daily with weekly summaries and monthly completion scores.</p>
           <div class="meta"><span class="price">€9</span><span class="tag">Spreadsheet</span></div>
+          <a class="cta-buy" href="#payment">Buy — €9</a>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">✉️</div>
           <h3>Email Templates Pack</h3>
           <p>15 professional emails: outreach, proposals, onboarding, updates, invoicing, follow-ups.</p>
           <div class="meta"><span class="price">€15</span><span class="tag">Document</span></div>
+          <a class="cta-buy" href="#payment">Buy — €15</a>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">🚀</div>
           <h3>Client Onboarding Checklist</h3>
           <p>Step-by-step onboarding: pre-kickoff, kickoff agenda, first week, first month.</p>
           <div class="meta"><span class="price">€12</span><span class="tag">Checklist</span></div>
+          <a class="cta-buy" href="#payment">Buy — €12</a>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">📝</div>
           <h3>Meeting Notes Template</h3>
           <p>Capture decisions, action items, and follow-ups for any meeting type.</p>
           <div class="meta"><span class="price">€7</span><span class="tag">Document</span></div>
+          <a class="cta-buy" href="#payment">Buy — €7</a>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">📋</div>
           <h3>Project Management Tracker</h3>
           <p>21-task tracker with milestones, dashboard, team roster, and formulas.</p>
           <div class="meta"><span class="price">€12</span><span class="tag">Spreadsheet</span></div>
+          <a class="cta-buy" href="#payment">Buy — €12</a>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">🎯</div>
           <h3>Goal-Setting Worksheet</h3>
           <p>SMART goals, 90-day action plan, obstacle planning, weekly check-ins.</p>
           <div class="meta"><span class="price">€9</span><span class="tag">Worksheet</span></div>
+          <a class="cta-buy" href="#payment">Buy — €9</a>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">📱</div>
           <h3>Social Media Audit Checklist</h3>
           <p>40-point audit: profiles, content, engagement, competitors, analytics.</p>
           <div class="meta"><span class="price">€12</span><span class="tag">Checklist</span></div>
+          <a class="cta-buy" href="#payment">Buy — €12</a>
         </article>
       </div>
     </div>
@@ -200,9 +226,54 @@
           <li>Lifetime updates included</li>
           <li>Instant download after payment</li>
         </ul>
-        <a class="cta" href="#contact">Get the bundle</a>
+        <a class="cta" href="#payment">Get the bundle — €79</a>
         <p class="pay">Payment accepted in USDC or via standard payment methods.</p>
       </div>
+    </div>
+  </section>
+
+  <!-- EMAIL CAPTURE -->
+  <section>
+    <div class="container">
+      <div class="email-capture">
+        <h2>Get a Free Template</h2>
+        <p style="color:var(--muted);max-width:500px;margin:0 auto 20px;">Subscribe and receive our <strong>Freelancer Starter Pack</strong> (Invoice + Budget Tracker + Proposal) free. Plus weekly tips, new templates, and exclusive discounts.</p>
+        <form action="mailto:medinaskatter@gmail.com" method="get" enctype="text/plain" style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px;">
+          <input type="email" name="email" placeholder="your@email.com" required aria-label="Email address">
+          <button type="submit">Send me the free pack</button>
+        </form>
+        <p style="color:var(--muted);font-size:0.8rem;margin-top:12px;">No spam. Unsubscribe anytime. Your email is never shared.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAYMENT SECTION -->
+  <section id="payment">
+    <div class="container" style="text-align:center;padding-bottom:64px;">
+      <h2>How to Purchase</h2>
+      <p class="section-sub">Choose your payment method. All payments are verified before delivery.</p>
+      <div class="payment-box">
+        <h3>Option 1: USDC (Crypto)</h3>
+        <p style="color:var(--muted);margin-bottom:12px;">Send USDC to the address below. Include your email and the template name in the transaction memo/note (if supported) or email proof of payment.</p>
+        <code>0x96905a6d83e753ef89321f0529b59e5971e28287</code>
+        <ol>
+          <li>Send the exact amount in USDC to the address above.</li>
+          <li>Email <a href="mailto:medinaskatter@gmail.com" style="color:var(--accent)">medinaskatter@gmail.com</a> with your transaction hash and the template(s) you want.</li>
+          <li>Templates delivered within 24 hours via email as downloadable files.</li>
+        </ol>
+      </div>
+      <div class="payment-box" style="margin-top:20px;">
+        <h3>Option 2: Standard Payment (PayPal / Bank Transfer)</h3>
+        <p style="color:var(--muted);margin-bottom:12px;">Email <a href="mailto:medinaskatter@gmail.com" style="color:var(--accent)">medinaskatter@gmail.com</a> with the template(s) you'd like to purchase. You'll receive a PayPal invoice or bank transfer details within 24 hours. Templates delivered immediately after payment confirmation.</p>
+      </div>
+      <p class="pay" style="margin-top:24px;">USDC (public receiving address): 0x96905a6d83e753ef89321f0529b59e5971e28287</p>
+      <nav class="legal" aria-label="Legal and support links">
+        <a href="TERMS_OF_USE.md">Terms of Use</a>
+        <a href="PRIVACY_POLICY.md">Privacy Policy</a>
+        <a href="LICENSE_AND_REFUND_POLICY.md">License &amp; Refund Policy</a>
+        <a href="SUPPORT.md">Support</a>
+        <a href="FAQ.md">FAQ</a>
+      </nav>
     </div>
   </section>
 
