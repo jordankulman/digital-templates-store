@@ -929,15 +929,62 @@ Every order is delivered by email, and I can brand and configure the templates f
     </div>
   </section>
 
+  <section id="retainer-service">
+    <div class="container">
+      <div class="service">
+        <h2>Monthly branded template retainer</h2>
+        <p style="color:var(--muted)">Need a steady supply of documents that match your brand, month after month?</p>
+        <div class="service-price">€49<span style="font-size:1rem;color:var(--muted)">/month</span></div>
+        <p style="color:var(--muted)">Two templates customized per month, delivered by email after each monthly payment.</p>
+        <ul>
+          <li>Two branded templates each month (business name, logo, colors, contact details)</li>
+          <li>One revision round per template</li>
+          <li>Priority email support for the files in your retainer</li>
+          <li>Manual monthly invoice by email; cancel any month before the next invoice</li>
+        </ul>
+        <a class="cta" href="mailto:medinaskatter@gmail.com?subject=Order%3A%20Monthly%20Branded%20Template%20Retainer%20%28%E2%82%AC49%2Fmonth%29&body=Hi%2C%20I%20would%20like%20to%20start%20the%20Monthly%20Branded%20Template%20Retainer%20%28%E2%82%AC49%2Fmonth%2C%20two%20branded%20templates%20per%20month%29.%0A%0ABusiness%20%2F%20your%20name%3A%0ATemplates%20I%20want%20this%20month%20%28up%20to%20two%29%3A%0ALogo%20file%20%28attach%20or%20link%29%3A%0ABrand%20colors%20%28hex%29%3A%0AContact%20details%20to%20include%3A%0APreferred%20payment%20method%20%28USDC%20%2F%20PayPal%20%2F%20bank%20transfer%29%3A%0A%0APlease%20reply%20with%20the%20first%20invoice%20and%20next%20steps.">Order retainer — €49/month</a>
+        <p class="order-fallback"><span class="order-summary">Monthly Branded Template Retainer — €49/month — pay medinaskatter@gmail.com</span><br><button type="button" class="copy-service" data-name="Monthly Branded Template Retainer" data-price="49">Copy order details</button> <button type="button" class="copy-service-email">Copy email address</button><span class="copy-confirm" role="status" aria-live="polite"></span></p>
+        <p class="pay">Payment by USDC, PayPal or bank transfer. This is manual work delivered by email; no automatic charge and no subscription taken from this site.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="white-label-license">
+    <div class="container">
+      <div class="service">
+        <h2>White-label reseller license</h2>
+        <p style="color:var(--muted)">For agencies and consultants who deliver documents under their own brand.</p>
+        <div class="service-price">€199</div>
+        <p style="color:var(--muted)">One-time license to rebrand the 25 templates and use them in client deliverables.</p>
+        <ul>
+          <li>Rebrand all 25 templates with your own business name, logo and colors</li>
+          <li>Use them in deliverables for up to 25 end clients</li>
+          <li>Editable source files, licensed for one business</li>
+          <li>No resale or redistribution of the templates as standalone products</li>
+          <li>License terms confirmed by email before payment</li>
+        </ul>
+        <a class="cta" href="mailto:medinaskatter@gmail.com?subject=Enquiry%3A%20White-Label%20Reseller%20License%20%28%E2%82%AC199%29&body=Hi%2C%20I%20would%20like%20to%20enquire%20about%20the%20White-Label%20Reseller%20License%20%28%E2%82%AC199%20one-time%29.%0A%0ABusiness%20%2F%20agency%20name%3A%0AWebsite%3A%0AHow%20I%20plan%20to%20use%20the%20templates%20with%20clients%20%28up%20to%2025%20end%20clients%29%3A%0APreferred%20payment%20method%20%28USDC%20%2F%20PayPal%20%2F%20bank%20transfer%29%3A%0A%0APlease%20send%20the%20license%20terms%20to%20review%20before%20payment.">Enquire about the license — €199</a>
+        <p class="order-fallback"><span class="order-summary">White-Label Reseller License — €199 one-time — pay medinaskatter@gmail.com</span><br><button type="button" class="copy-service" data-name="White-Label Reseller License" data-price="199">Copy order details</button> <button type="button" class="copy-service-email">Copy email address</button><span class="copy-confirm" role="status" aria-live="polite"></span></p>
+        <p class="pay">One-time payment by USDC, PayPal or bank transfer after the license scope is confirmed by email.</p>
+      </div>
+    </div>
+  </section>
+
   <!-- EMAIL CAPTURE -->
   <section>
     <div class="container">
       <div class="email-capture">
         <h2>Get a Free Template</h2>
-        <p style="color:var(--muted);max-width:500px;margin:0 auto 20px;">Subscribe and receive our <strong>Freelancer Starter Pack</strong> (Invoice + Budget Tracker + Proposal) free. Plus weekly tips, new templates, and exclusive discounts.</p>
-        <form id="leadForm" action="mailto:medinaskatter@gmail.com" method="get" enctype="text/plain" style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px;">
+        <p style="color:var(--muted);max-width:500px;margin:0 auto 20px;">Request one free template and we will email it to you: the Invoice Template, Monthly Budget Tracker, Freelance Proposal, or the three-file Freelancer Starter Pack. No newsletter, no subscription.</p>
+        <form id="leadForm" novalidate style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px;">
           <input type="email" name="email" placeholder="your@email.com" required aria-label="Email address">
-          <button type="submit">Send me the free pack</button>
+          <select name="template" aria-label="Which free template" style="padding:12px;border-radius:8px;border:1px solid var(--border);background:#0b1220;color:var(--text);">
+            <option>Invoice Template</option>
+            <option>Monthly Budget Tracker</option>
+            <option>Freelance Proposal Template</option>
+            <option>Freelancer Starter Pack</option>
+          </select>
+          <button type="submit">Send me the free template</button>
         </form>
         <p id="leadStatus" style="color:var(--green);font-size:0.9rem;margin-top:10px;min-height:1.2em;"></p>
         <a id="leadFallback" href="mailto:medinaskatter@gmail.com?subject=Free%20Starter%20Pack%20Request" style="display:none;color:var(--accent);font-size:0.9rem;">If your email app did not open, click here to request the pack</a>
@@ -1048,11 +1095,13 @@ Every order is delivered by email, and I can brand and configure the templates f
       <a href="small-business-templates/" style="color:var(--accent);text-decoration:none;margin:0 8px;">Small Business Templates</a>
       <a href="content-marketing-templates/" style="color:var(--accent);text-decoration:none;margin:0 8px;">Content &amp; Marketing Templates</a>
       <a href="referral/" style="color:var(--accent);text-decoration:none;margin:0 8px;">Referral Program</a>
+      <a href="offers/" style="color:var(--accent);text-decoration:none;margin:0 8px;">All Offers</a>
     </p>
     © 2026 · Digital Templates · All rights reserved.
   </div>
 </footer>
 <script>
+var LEAD_ENDPOINT = 'https://templates-lead-capture-qzc3z6-preview.freebuff.site/api/leads';
 function buildLeadMailto(email){
   var subject = 'Free Starter Pack Request';
   var body = 'Please send me the free Freelancer Starter Pack (Invoice + Budget Tracker + Proposal).\n\nMy email: ' + email + '\n\nThanks!';
@@ -1095,20 +1144,38 @@ document.addEventListener('DOMContentLoaded', function(){
   var form = document.getElementById('leadForm');
   if(form){
     form.addEventListener('submit', function(e){
+      e.preventDefault();
       var input = form.querySelector('input[name="email"]');
       var email = input ? input.value.trim() : '';
-      if(!email) return;
-      e.preventDefault();
-      var addr = document.getElementById('leadAddress');
-      if(addr) addr.textContent = email;
-      var wrap = document.getElementById('leadAddressWrap');
-      if(wrap) wrap.style.display = 'block';
-      var url = buildLeadMailto(email);
-      var fb = document.getElementById('leadFallback');
-      if(fb){ fb.href = url; fb.style.display = 'inline-block'; }
+      var select = form.querySelector('select[name="template"]');
+      var template = select ? select.value : 'Freelancer Starter Pack';
+      if(!email || email.indexOf('@') < 1) return;
       var status = document.getElementById('leadStatus');
-      if(status){ status.textContent = 'Opening your email app\u2026 if nothing opens, copy your address below.'; }
-      window.location.href = url;
+      if(status) status.textContent = 'Sending your request\u2026';
+      fetch(LEAD_ENDPOINT, {
+        method:'POST',
+        headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({email:email, template:template, source:location.pathname})
+      }).then(function(r){ return r.json(); }).then(function(data){
+        if(!data || !data.ok) throw new Error('failed');
+        var addr = document.getElementById('leadAddress');
+        if(addr) addr.textContent = email;
+        var wrap = document.getElementById('leadAddressWrap');
+        if(wrap) wrap.style.display = 'block';
+        var fb = document.getElementById('leadFallback');
+        if(fb){ fb.href = buildLeadMailto(email); fb.style.display = 'inline-block'; }
+        if(status) status.textContent = 'Request received. Your free template will be emailed to ' + email + '.';
+        form.reset();
+      }).catch(function(){
+        var addr = document.getElementById('leadAddress');
+        if(addr) addr.textContent = email;
+        var wrap = document.getElementById('leadAddressWrap');
+        if(wrap) wrap.style.display = 'block';
+        var fb = document.getElementById('leadFallback');
+        if(fb){ fb.href = buildLeadMailto(email); fb.style.display = 'inline-block'; }
+        if(status) status.textContent = 'The form could not send. Opening your email app\u2026';
+        window.location.href = buildLeadMailto(email);
+      });
     });
   }
   document.addEventListener('click', function(e){

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Template — Invoice, Budget Tracker or Proposal</title>
+<meta name="description" content="Request one free editable template: invoice, monthly budget tracker or freelance proposal. Delivered by email, no card and no subscription.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://jordankulman.github.io/digital-templates-store/free-sample/">
+<link rel="stylesheet" href="../assets/landing.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../">Digital Templates Store</a>
+    <nav>
+      <a href="../">Store</a>
+      <a href="../offers/">Offers</a>
+      <a href="../blog/">Blog</a>
+      <a href="../referral/">Referral</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+
+<h1>Get one free template</h1>
+<p class="lead">Pick one of three templates and we will email it to you. No card, no subscription, no newsletter — one file, free.</p>
+
+<h2>What you can request</h2>
+<table>
+  <thead><tr><th>Template</th><th>Normally</th><th>What it is</th></tr></thead>
+  <tbody>
+    <tr><td>Invoice Template</td><td>€9</td><td>A CSV invoice with line items, tax, discount and payment status columns.</td></tr>
+    <tr><td>Monthly Budget Tracker</td><td>€12</td><td>A CSV budget with categories, planned vs actual and a monthly summary.</td></tr>
+    <tr><td>Freelance Proposal Template</td><td>€12</td><td>A Markdown proposal covering scope, deliverables, timeline and price.</td></tr>
+  </tbody>
+</table>
+<p>All three are editable files. CSV opens in Excel, Google Sheets, LibreOffice or Numbers; Markdown opens in any text editor, Notion or Obsidian.</p>
+
+<div class="cta-box">
+  <h2>Request your free template</h2>
+  <form id="sampleForm" novalidate style="margin:8px 0 4px;">
+    <p style="margin:0 0 10px;">
+      <label for="sampleEmail" class="fine" style="display:block;margin-bottom:4px;">Your email</label>
+      <input id="sampleEmail" name="email" type="email" required placeholder="you@example.com" aria-label="Email address" style="width:100%;max-width:420px;padding:12px;border-radius:8px;border:1px solid var(--border);background:#0b1220;color:var(--text);">
+    </p>
+    <p style="margin:0 0 12px;">
+      <label for="sampleTemplate" class="fine" style="display:block;margin-bottom:4px;">Which template</label>
+      <select id="sampleTemplate" name="template" aria-label="Free template choice" style="width:100%;max-width:420px;padding:12px;border-radius:8px;border:1px solid var(--border);background:#0b1220;color:var(--text);">
+        <option>Invoice Template</option>
+        <option>Monthly Budget Tracker</option>
+        <option>Freelance Proposal Template</option>
+        <option>Freelancer Starter Pack</option>
+      </select>
+    </p>
+    <input type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
+    <button class="btn" type="submit">Email me the free template</button>
+  </form>
+  <p id="sampleStatus" role="status" aria-live="polite" class="fine" style="min-height:1.3em;color:var(--green);"></p>
+  <p id="sampleFallback" class="fine" style="display:none;">If the form did not work, email <a href="mailto:medinaskatter@gmail.com?subject=Free%20template%20request">medinaskatter@gmail.com</a> with the template you want.</p>
+  <p class="fine">We use your email only to send the requested file and answer follow-up questions. Delivery is manual, so it may take a little while; the file arrives as an email attachment.</p>
+</div>
+
+<h2>Why give one away</h2>
+<p>A template is easier to judge by opening it than by reading a description. The free file is the real one, not a stripped demo: same columns, same structure, same instructions. If it fits how you work, the rest of the catalog is the same quality; if it does not, you have lost nothing.</p>
+<p>If you want the full library afterwards, all 25 templates are available together for €99, and individual files are €7 to €15.</p>
+<p class="fine">No purchase is required for the free template. One request per email address is enough; duplicate requests are ignored.</p>
+
+<script>
+(function(){
+  var form = document.getElementById('sampleForm');
+  if(!form) return;
+  var status = document.getElementById('sampleStatus');
+  var fallback = document.getElementById('sampleFallback');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = form.querySelector('input[name="email"]').value.trim();
+    var template = form.querySelector('select[name="template"]').value;
+    var company = form.querySelector('input[name="company"]');
+    if(!email || email.indexOf('@') < 1){ if(status) status.textContent = 'Please enter a valid email address.'; return; }
+    if(status){ status.textContent = 'Sending your request…'; }
+    fetch('https://templates-lead-capture-qzc3z6-preview.freebuff.site/api/leads', {
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({email:email, template:template, source:location.pathname, company: company ? company.value : ''})
+    }).then(function(r){ return r.json(); }).then(function(data){
+      if(!data || !data.ok) throw new Error('failed');
+      if(status){ status.textContent = 'Request received. Your free template will be emailed to ' + email + '.'; }
+      form.reset();
+    }).catch(function(){
+      if(status){ status.textContent = 'The form could not send. Use the email fallback below.'; }
+      if(fallback) fallback.style.display = 'block';
+    });
+  });
+})();
+</script>
+
+</main>
+<footer class="site">
+  <div class="wrap">
+    <p>
+      <a href="../">Store</a>
+      <a href="../offers/">All offers</a>
+      <a href="../blog/">Blog</a>
+      <a href="../referral/">Referral program</a>
+    </p>
+    <p>&copy; 2026 Digital Templates Store. Orders and delivery by email: <a href="mailto:medinaskatter@gmail.com">medinaskatter@gmail.com</a>.</p>
+  </div>
+</footer>
+</body>
+</html>
