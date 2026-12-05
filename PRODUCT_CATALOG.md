@@ -1,8 +1,8 @@
 # Product Catalog — Digital Templates Store
 
-**Total products:** 24 templates
+**Total products:** 25 templates
 **Price range:** €7–€15 individual
-**Complete bundle:** €99 (all 24 templates, save 55%)
+**Complete bundle:** €99 (all 25 templates, save 55%)
 **Last updated:** December 5, 2026
 
 ---
@@ -91,6 +91,11 @@ All 9 building blocks with examples, value proposition canvas, and cost analysis
 **File:** `products/swot-analysis-template.md`
 **Format:** Markdown/Word/Google Docs
 
+### 25. Marketing Plan Template — €15
+Market analysis, channel strategy, 90-day launch plan, KPI tracking, risk assessment.
+**File:** `products/marketing-plan-template.md`
+**Format:** Markdown/Word/Google Docs
+
 ### 15. Competitor Analysis Template — €15
 Competitor profiles, feature matrix, SWOT, pricing analysis, market gaps, monitoring plan.
 **File:** `products/competitor-analysis-template.md`
@@ -166,7 +171,7 @@ Track up to 10 habits daily with weekly summaries and monthly completion scores.
 **Savings:** 40% vs individual
 
 ### Complete Bundle — €99
-All 24 templates
+All 25 templates
 **Savings:** 55% vs individual (€247 total)
 
 ---
